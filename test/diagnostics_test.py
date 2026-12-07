@@ -9,12 +9,13 @@ from veros.state import VerosState
 @pytest.fixture
 def diagnostic_state():
     from veros.settings import SETTINGS
-    from veros.variables import VARIABLES, DIM_TO_SHAPE_VAR
+    from veros.variables import VARIABLES, DIM_TO_SHAPE_VAR, TIMESTEPS, XT, YT, Variable
 
     previous = runtime_settings.diskless_mode, runtime_settings.use_io_threads
     object.__setattr__(runtime_settings, "diskless_mode", True)
     object.__setattr__(runtime_settings, "use_io_threads", False)
-    state = VerosState(VARIABLES, SETTINGS, dict(DIM_TO_SHAPE_VAR, isle=1))
+    var_meta = dict(VARIABLES, custom_average=Variable("Custom average", XT + TIMESTEPS + YT))
+    state = VerosState(var_meta, SETTINGS, dict(DIM_TO_SHAPE_VAR, isle=1))
     with state.settings.unlock():
         state.settings.nx = 4
         state.settings.ny = 4
@@ -55,6 +56,31 @@ def test_average_finalize_resets_window(diagnostic_state):
     for value in empty.values():
         np.testing.assert_array_equal(value, 0)
     np.testing.assert_array_equal(values["temp"], 6)
+
+
+def test_average_finalizes_nontrailing_timestep_before_delayed_output(diagnostic_state, tmp_path):
+    h5netcdf = pytest.importorskip("h5netcdf")
+    from veros.diagnostics.averages import Averages
+
+    state = diagnostic_state
+    diagnostic = Averages(state)
+    diagnostic.output_variables = ("custom_average",)
+    diagnostic.output_frequency = 1
+    diagnostic.output_path = str(tmp_path / "averages.nc")
+    diagnostic.initialize(state)
+    with state.variables.unlock():
+        state.variables.tau = 1
+        slots = npx.array([11, 22, 33])[None, :, None]
+        state.variables.custom_average = npx.broadcast_to(slots, state.variables.custom_average.shape)
+    diagnostic.diagnose(state)
+    values = diagnostic.finalize(state)
+
+    with state.variables.unlock():
+        state.variables.tau = 2
+    object.__setattr__(runtime_settings, "diskless_mode", False)
+    diagnostic.write_finalized(state, values)
+    with h5netcdf.File(diagnostic.output_path, "r") as output:
+        np.testing.assert_array_equal(output.variables["custom_average"][:], np.full((1, 4, 4), 22))
 
 
 @pytest.mark.parametrize("kind", ("energy", "overturning"))

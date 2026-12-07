@@ -2,7 +2,7 @@ import copy
 
 from veros import time, logger
 from veros.diagnostics.base import VerosDiagnostic
-from veros.variables import TIMESTEPS
+from veros.variables import select_timestep
 
 DEFAULT_OUTPUT_VARS = [
     "dxt",
@@ -104,11 +104,4 @@ class Snapshot(VerosDiagnostic):
 
     def finalize(self, state):
         vs = state.variables
-        values = {}
-        for key in self.output_variables:
-            dims = self.var_meta[key].dims
-            value = vs.get(key)
-            if dims and any(dim in TIMESTEPS for dim in dims):
-                value = value[tuple(vs.tau if dim in TIMESTEPS else slice(None) for dim in dims)]
-            values[key] = value
-        return values
+        return {key: select_timestep(vs.get(key), self.var_meta[key].dims, vs.tau) for key in self.output_variables}

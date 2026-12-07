@@ -1,7 +1,7 @@
 import copy
 
 from veros.diagnostics.base import VerosDiagnostic
-from veros.variables import TIMESTEPS, Variable
+from veros.variables import TIMESTEPS, Variable, select_timestep
 from veros.core.operators import numpy as npx
 
 
@@ -63,7 +63,12 @@ class Averages(VerosDiagnostic):
 
     def finalize(self, state):
         avg_vs = self.variables
-        values = {key: avg_vs.get(key) / npx.maximum(avg_vs.average_nitts, 1) for key in self.output_variables}
+        nitts = npx.maximum(avg_vs.average_nitts, 1)
+        timestep = state.variables.tau
+        values = {
+            key: select_timestep(avg_vs.get(key) / nitts, self.var_meta[key].dims, timestep)
+            for key in self.output_variables
+        }
         for key in self.output_variables:
             setattr(avg_vs, key, npx.zeros_like(avg_vs.get(key)))
         avg_vs.average_nitts = 0

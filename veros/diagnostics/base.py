@@ -51,7 +51,7 @@ class VerosDiagnostic(metaclass=abc.ABCMeta):
             return
         if not os.path.isfile(self.get_output_file_name(state)):
             self.initialize_output(state)
-        self.write_output(state, values, time_value=time_value, time_indexed=True)
+        self.write_output(state, values, time_value=time_value)
 
     def initialize_variables(self, state):
         if self.var_meta is None:
@@ -104,11 +104,13 @@ class VerosDiagnostic(metaclass=abc.ABCMeta):
                     nctools.write_variable(state, key, var, var_data, outfile)
 
     @do_not_disturb
-    def write_output(self, state, values=None, *, time_value=None, time_indexed=False):
+    def write_output(self, state, values=None, *, time_value=None):
         vs = state.variables
 
         if runtime_settings.diskless_mode:
             return
+
+        timestep_selected = values is not None
 
         with nctools.threaded_io(self.get_output_file_name(state), "r+") as outfile:
             current_days = time.convert_time(vs.time if time_value is None else time_value, "seconds", "days")
@@ -116,5 +118,5 @@ class VerosDiagnostic(metaclass=abc.ABCMeta):
 
             for key in self.output_variables:
                 var = self.var_meta[key]
-                var_data = self.variables.get(key) if values is None else values[key]
-                nctools.write_variable(state, key, var, var_data, outfile, time_indexed=time_indexed)
+                var_data = values[key] if timestep_selected else self.variables.get(key)
+                nctools.write_variable(state, key, var, var_data, outfile, timestep_selected=timestep_selected)

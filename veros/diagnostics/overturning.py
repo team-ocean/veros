@@ -118,17 +118,15 @@ class Overturning(VerosDiagnostic):
 
     def finalize(self, state):
         ovt_vs = self.variables
-        mean_variables = ("trans", "vsf_iso", "vsf_depth", "bolus_iso", "bolus_depth")
+        nitts = npx.maximum(ovt_vs.nitts, 1)
+        mean_variables = tuple(
+            key for key in ("trans", "vsf_iso", "vsf_depth", "bolus_iso", "bolus_depth") if key in self.output_variables
+        )
         values = {
-            key: ovt_vs.get(key) / npx.maximum(ovt_vs.nitts, 1) if key in mean_variables else ovt_vs.get(key)
-            for key in self.output_variables
+            key: ovt_vs.get(key) / nitts if key in mean_variables else ovt_vs.get(key) for key in self.output_variables
         }
-        for var in mean_variables:
-            if var not in self.output_variables:
-                continue
-
-            val = getattr(ovt_vs, var)
-            setattr(ovt_vs, var, val * 0)
+        for key in mean_variables:
+            setattr(ovt_vs, key, ovt_vs.get(key) * 0)
 
         ovt_vs.nitts = 0
         return values
