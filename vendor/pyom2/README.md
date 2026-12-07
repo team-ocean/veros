@@ -4,6 +4,8 @@ The archive contains [PyOM 2.3.1](https://github.com/ceden/pyOM2/releases/tag/2.
 
 The patches apply upstream’s [Python build repair](https://github.com/ceden/pyOM2/commit/37407dd64770ef1231104aadf0595920a5274b5a), preserve double-precision model arithmetic and the unequal-timestep free-surface correction, and repair uninitialized intermediates and the upper W-grid DST3 stencil. The tests exercise the shared hydrostatic configurations.
 
+Use Superbee or DST3 when comparing W-grid advection in the TKE, EKE, or IDEMIX1 closures. The PyOM adapter rejects Veros states with first-order W-grid upwind enabled through `enable_tke_upwind_advection`, `enable_eke_upwind_advection`, or `enable_idemix_upwind_advection`.
+
 Run the build from the Veros repository root with gfortran, BLAS, LAPACK and the Veros test environment available.
 
 ```sh

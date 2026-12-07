@@ -57,7 +57,7 @@ SETTINGS = {
     "enable_dst3_advection": Setting(False, bool, "use third-order direct space-time tracer advection"),
     "enable_superbee_advection": Setting(False, bool, "enable advection scheme with implicit mixing"),
     "enable_conserve_energy": Setting(True, bool, "exchange energy consistently"),
-    "enable_take_P_diss_adv_from_tke": Setting(False, bool, "exchange tracer advection dissipation with TKE"),
+    "enable_take_P_diss_adv_from_tke": Setting(True, bool, "exchange tracer advection dissipation with TKE"),
     "enable_store_lateral_friction_heat": Setting(False, bool, "route lateral friction dissipation to heat"),
     "enable_store_gm_diss_in_idemix": Setting(True, bool, "route GM dissipation to IDEMIX when EKE is disabled"),
     "enable_store_bottom_friction_tke": Setting(
