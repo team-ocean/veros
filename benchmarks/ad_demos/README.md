@@ -97,6 +97,16 @@ negative after forcing and advection. The setting is off by default. Reports rec
 PyOM transfer rejects the enabled policy because its Fortran model does not
 implement these equations.
 
+
+Finite-response matrix cases accept `--checkpoint-storage device` to keep RAM
+state checkpoints on the compute device. Storage limits count the checkpoint
+payload. Compilation, live fields, and allocator reservations also use memory.
+
+Use `--reverse-backend-optimization-level 0` to disable backend optimization for
+the checkpoint reverse executable. This option addresses a verified GPU
+discrepancy in the adjoint of the tracer tendency history. The same compiler
+option is available through `CheckpointedIntegrator(reverse_compiler_options=...)`.
+
 These experiments initialize no MPI communicator, including in MPI-enabled
 installations. `--timeout` sets a per-case limit in seconds (default 600).
 

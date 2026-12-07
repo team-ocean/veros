@@ -378,19 +378,24 @@ class CheckpointedIntegrator:
     ``terminal_objective(final)`` returns the final loss. ``record_objective(records)``
     contributes a loss per forward step with a singleton step axis. Both may accept
     ``parameters`` for direct dependence on setting overrides.
+    ``reverse_compiler_options`` applies JAX compilation options only to the
+    one-step reverse executable. Forward and terminal compilation are unchanged.
     """
 
-    def __init__(self, prepared, *, terminal_objective=None, record_objective=None):
+    def __init__(self, prepared, *, terminal_objective=None, record_objective=None, reverse_compiler_options=None):
         import jax
         import jax.numpy as jnp
         from veros import runtime_state, runtime_settings
 
         self._comm = runtime_settings.mpi_comm if runtime_state.proc_num > 1 else None
         self._ranks = runtime_state.proc_num
+        self.reverse_compiler_options = None if reverse_compiler_options is None else dict(reverse_compiler_options)
         if self._comm is not None:
-            objectives = self._comm.allgather((terminal_objective is not None, record_objective is not None))
+            objectives = self._comm.allgather(
+                (terminal_objective is not None, record_objective is not None, self.reverse_compiler_options)
+            )
             if any(item != objectives[0] for item in objectives):
-                raise ValueError("MPI ranks must agree on objective interfaces")
+                raise ValueError("MPI ranks must agree on objective interfaces and reverse compiler options")
         if terminal_objective is None and record_objective is None:
             raise ValueError("Provide a terminal_objective or record_objective")
         self.prepared = prepared
@@ -428,7 +433,10 @@ class CheckpointedIntegrator:
                 return jnp.asarray(0.0)
 
         self._forward = jax.jit(step)
-        self._reverse = jax.jit(reverse)
+        if self.reverse_compiler_options is None:
+            self._reverse = jax.jit(reverse)
+        else:
+            self._reverse = jax.jit(reverse, compiler_options=self.reverse_compiler_options)
         terminal = bind_objective(terminal_objective)
         self._terminal = jax.jit(
             jax.value_and_grad(lambda c, p: terminal(c, p) / self._ranks, argnums=(0, 1), allow_int=True)
@@ -740,6 +748,7 @@ class CheckpointedIntegrator:
                 parameter_bytes=sum(leaf.size * leaf.dtype.itemsize for leaf in jax.tree.leaves(parameters)),
                 forward_signatures=self._forward._cache_size(),
                 reverse_signatures=self._reverse._cache_size(),
+                reverse_compiler_options=self.reverse_compiler_options,
                 ranks=self._ranks,
                 input_peak_ram_bytes=input_store.statistics["peak_ram_bytes"],
                 input_peak_disk_bytes=input_store.statistics["peak_disk_bytes"],
