@@ -90,6 +90,10 @@ def read_restart(state):
     logger.info(f"Reading restart data from {restart_filename}")
 
     with h5tools.threaded_io(restart_filename, "r") as infile, state.variables.unlock():
+        reference_widths = infile.attrs.get("veros_reference_dzt")
+        if reference_widths is not None and not np.array_equal(reference_widths, np.asarray(state.variables.dzt)):
+            raise RuntimeError(f"Restart file {restart_filename} has different vertical layer widths")
+
         # core restart
         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
         _, restart_data = read_from_h5(state.dimensions, restart_vars, infile, "core", settings.enable_cyclic_x)
@@ -179,6 +183,8 @@ def write_restart(state, force=False):
     logger.info(f"Writing restart file {restart_filename}")
 
     with h5tools.threaded_io(restart_filename, "w") as outfile:
+        outfile.attrs["veros_reference_dzt"] = np.asarray(vs.dzt)
+
         # core restart
         vs = state.variables
         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
