@@ -1,6 +1,6 @@
 from veros.core.operators import numpy as npx
 
-from veros import veros_routine, veros_kernel, KernelOutput
+from veros import veros_routine, veros_kernel, KernelOutput, runtime_settings
 from veros.variables import allocate
 from veros.core import numerics, utilities, isoneutral
 from veros.core.operators import update, update_add, at
@@ -510,7 +510,8 @@ def harmonic_friction(state):
             )
             / (vs.cost[2:-2] * vs.dyt[2:-2])[npx.newaxis, :, npx.newaxis],
         )
-        vs.K_diss_h = numerics.calc_diss_u(state, diss)
+        diss_u = numerics.calc_diss_u(state, diss)
+        vs.K_diss_h = vs.K_diss_h + diss_u if runtime_settings.pyom_compatibility_mode else diss_u
 
     """
     Meridional velocity
@@ -804,7 +805,8 @@ def biharmonic_friction(state):
             )
             / (vs.cost[npx.newaxis, 2:-2, npx.newaxis] * vs.dyt[npx.newaxis, 2:-2, npx.newaxis]),
         )
-        vs.K_diss_h = numerics.calc_diss_u(state, diss)
+        diss_u = numerics.calc_diss_u(state, diss)
+        vs.K_diss_h = vs.K_diss_h + diss_u if runtime_settings.pyom_compatibility_mode else diss_u
 
     """
     Meridional velocity
@@ -998,6 +1000,9 @@ def friction(state):
     """
     horizontal friction
     """
+    if runtime_settings.pyom_compatibility_mode and settings.enable_conserve_energy:
+        vs.K_diss_h = update(vs.K_diss_h, at[...], 0.0)
+
     if settings.enable_hor_friction:
         vs.update(harmonic_friction(state))
 

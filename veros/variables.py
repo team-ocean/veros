@@ -162,6 +162,13 @@ def get_shape(dimensions, grid, include_ghosts=True, local=True):
     return tuple(shape)
 
 
+def select_timestep(array, dims, timestep):
+    if dims and any(dim in TIMESTEPS for dim in dims):
+        index = tuple(timestep if dim in TIMESTEPS else slice(None) for dim in dims)
+        return array[index]
+    return array
+
+
 def remove_ghosts(array, dims):
     if dims is None:
         # scalar

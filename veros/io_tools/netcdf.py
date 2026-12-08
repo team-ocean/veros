@@ -137,7 +137,7 @@ def add_dimension(dim, dim_size, ncfile):
     ncfile.dimensions[dim] = int(dim_size)
 
 
-def write_variable(state, key, var, var_data, ncfile, time_step=-1):
+def write_variable(state, key, var, var_data, ncfile, time_step=-1, *, timestep_selected=False):
     var_data = var_data * var.scale
 
     gridmask = var.get_mask(state.settings, state.variables)
@@ -145,9 +145,14 @@ def write_variable(state, key, var, var_data, ncfile, time_step=-1):
         newaxes = (slice(None),) * gridmask.ndim + (np.newaxis,) * (var_data.ndim - gridmask.ndim)
         var_data = np.where(gridmask.astype("bool")[newaxes], var_data, variables.get_fill_value(var_data.dtype))
 
-    if var.dims:
-        tmask = tuple(state.variables.tau if dim in variables.TIMESTEPS else slice(None) for dim in var.dims)
-        var_data = variables.remove_ghosts(var_data, var.dims)[tmask].T
+    dims = var.dims
+    if dims:
+        if timestep_selected:
+            dims = tuple(dim for dim in dims if dim not in variables.TIMESTEPS)
+        var_data = variables.remove_ghosts(var_data, dims)
+        if not timestep_selected:
+            var_data = variables.select_timestep(var_data, dims, state.variables.tau)
+        var_data = var_data.T
 
     var_obj = ncfile.variables[key]
 

@@ -1,7 +1,9 @@
-name: Tests
+name: CI
 
 on:
   pull_request:
+
+  merge_group:
 
   push:
     branches:
@@ -93,12 +95,12 @@ jobs:
           pushd $PYOM2_DIR
           pip install meson ninja
           mv pyOM2_site_specific_meson site_specific.mk_
-          tar xzf pyOM2.1.0.tar.gz
+          tar xzf pyOM2.3.1.tar.gz
           git init
           for patchfile in ./patches/*.patch; do
             git apply --whitespace=fix $patchfile
           done
-          make -C py_src -j 4 pyOM_code.so
+          make -C py_src HOSTTYPE= -j 4 pyOM_code.so
           popd
 
       - name: Export paths
@@ -111,3 +113,50 @@ jobs:
 
       - name: Upload coverage
         uses: codecov/codecov-action@v1
+
+  test-install:
+    uses: ./.github/workflows/test-install.yml
+
+  test-conda:
+    uses: ./.github/workflows/test-conda.yml
+
+  pre-commit:
+    uses: ./.github/workflows/pre-commit.yml
+
+  build-docs:
+    uses: ./.github/workflows/build-docs.yml
+
+  build-distributions:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/build-distributions.yml
+
+  all-ok:
+    if: ${{ always() }}
+    needs: [test, test-install, test-conda, pre-commit, build-docs, build-distributions]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Check test suite result
+        if: ${{ always() && needs.test.result != 'success' && needs.test.result != 'skipped' }}
+        run: exit 1
+
+      - name: Check pip installation result
+        if: ${{ always() && needs.test-install.result != 'success' && needs.test-install.result != 'skipped' }}
+        run: exit 1
+
+      - name: Check Conda result
+        if: ${{ always() && needs.test-conda.result != 'success' && needs.test-conda.result != 'skipped' }}
+        run: exit 1
+
+      - name: Check pre-commit result
+        if: ${{ always() && needs.pre-commit.result != 'success' && needs.pre-commit.result != 'skipped' }}
+        run: exit 1
+
+      - name: Check documentation result
+        if: ${{ always() && needs.build-docs.result != 'success' && needs.build-docs.result != 'skipped' }}
+        run: exit 1
+
+      - name: Check distribution build result
+        if: ${{ always() && needs.build-distributions.result != 'success' && needs.build-distributions.result != 'skipped' }}
+        run: exit 1

@@ -1,11 +1,8 @@
-import os
-
 from veros import veros_kernel, KernelOutput, runtime_settings
 from veros.core.operators import numpy as npx, update_multiply, at
 from veros.diagnostics.base import VerosDiagnostic
 from veros.variables import Variable
 from veros.distributed import global_sum
-
 
 ENERGY_VARIABLES = dict(
     nitts=Variable("nitts", None, write_to_restart=True),
@@ -112,6 +109,7 @@ class Energy(VerosDiagnostic):
     """Diagnose globally averaged energy cycle. Also averages energy in time."""
 
     name = "energy"  #:
+    supports_compilation = True
     output_path = "{identifier}.energy.nc"  #: File to write to. May contain format strings that are replaced with Veros attributes.
     output_frequency = None  #: Frequency (in seconds) in which output is written.
     sampling_frequency = None  #: Frequency (in seconds) in which variables are accumulated.
@@ -136,22 +134,16 @@ class Energy(VerosDiagnostic):
         self.variables.nitts = self.variables.nitts + 1
 
     def output(self, state):
-        if not os.path.isfile(self.get_output_file_name(state)):
-            self.initialize_output(state)
+        self.write_finalized(state, self.finalize(state))
 
+    def finalize(self, state):
         energy_vs = self.variables
-        nitts = float(energy_vs.nitts or 1)
-
-        for key in self.output_variables:
-            val = getattr(energy_vs, key)
-            setattr(energy_vs, key, val * state.settings.rho_0 / nitts)
-
-        self.write_output(state)
-
+        nitts = npx.maximum(energy_vs.nitts, 1)
+        values = {key: energy_vs.get(key) * state.settings.rho_0 / nitts for key in self.output_variables}
         for key in self.output_variables:
             setattr(energy_vs, key, 0.0)
-
         energy_vs.nitts = 0
+        return values
 
 
 @veros_kernel
@@ -296,6 +288,11 @@ def diagnose_kernel(state):
             )
         )
 
+    lateral_friction_transfer = 0.0 if settings.enable_store_lateral_friction_heat else mdiss_h
+    gm_transfer = settings.enable_eke or not settings.enable_idemix or settings.enable_store_gm_diss_in_idemix
+    gm_dissipation = mdiss_gm if gm_transfer else 0.0
+    skew_dissipation = mdiss_skew if gm_transfer else 0.0
+
     # meso-scale energy
     if settings.enable_eke:
         eke_m = mean_w(vs.eke[..., vs.tau])
@@ -306,7 +303,7 @@ def diagnose_kernel(state):
         eke_diss_tke = mean_w(vs.eke_diss_tke)
     else:
         eke_m = deke_m = eke_diss_tke = 0.0
-        eke_diss = mdiss_gm + mdiss_h + mdiss_skew
+        eke_diss = gm_dissipation + lateral_friction_transfer + skew_dissipation
         if not settings.enable_store_cabbeling_heat:
             eke_diss += -mdiss_hmix - mdiss_iso
 
@@ -356,11 +353,11 @@ def diagnose_kernel(state):
         ke_tke_m = mdiss_v
         ke_iw_m = mdiss_bot
 
-    hd_eke_m = -mdiss_skew
-    tke_hd_m = -mdiss_vmix - mdiss_adv
+    tke_hd_m = -mdiss_vmix
+    if settings.enable_take_P_diss_adv_from_tke:
+        tke_hd_m = tke_hd_m - mdiss_adv
 
     if not settings.enable_store_cabbeling_heat:
-        hd_eke_m = hd_eke_m - mdiss_hmix - mdiss_iso
         tke_hd_m = tke_hd_m - mdiss_nonlin
 
     return KernelOutput(
@@ -386,8 +383,8 @@ def diagnose_kernel(state):
         tke_diss_m=tke_diss,
         adv_diss_m=mdiss_adv,
         ke_hd_m=wrhom,
-        ke_eke_m=mdiss_h + mdiss_gm,
-        hd_eke_m=-mdiss_skew,
+        ke_eke_m=lateral_friction_transfer + gm_dissipation,
+        hd_eke_m=-skew_dissipation,
         ke_tke_m=ke_tke_m,
         ke_iw_m=ke_iw_m,
         tke_hd_m=tke_hd_m,

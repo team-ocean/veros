@@ -3,7 +3,7 @@ from veros.core.operators import numpy as npx
 from veros import veros_kernel, veros_routine, KernelOutput
 from veros.variables import allocate
 from veros.core import utilities, advection
-from veros.core.operators import update, update_add, at
+from veros.core.operators import update, update_add, at, safe_sqrt
 
 
 @veros_routine
@@ -45,21 +45,21 @@ def set_eke_diffusivities_kernel(state):
         calculate Rossby radius as minimum of mid-latitude and equatorial R. rad.
         """
         C_rossby = npx.sum(
-            npx.sqrt(npx.maximum(0.0, vs.Nsqr[:, :, :, vs.tau]))
+            safe_sqrt(npx.maximum(0.0, vs.Nsqr[:, :, :, vs.tau]))
             * vs.dzw[npx.newaxis, npx.newaxis, :]
             * vs.maskW[:, :, :]
             / settings.pi,
             axis=2,
         )
         vs.L_rossby = npx.minimum(
-            C_rossby / npx.maximum(npx.abs(vs.coriolis_t), 1e-16), npx.sqrt(C_rossby / npx.maximum(2 * vs.beta, 1e-16))
+            C_rossby / npx.maximum(npx.abs(vs.coriolis_t), 1e-16), safe_sqrt(C_rossby / npx.maximum(2 * vs.beta, 1e-16))
         )
 
         """
         calculate vertical viscosity and skew diffusivity
         """
-        vs.sqrteke = npx.sqrt(npx.maximum(0.0, vs.eke[:, :, :, vs.tau]))
-        vs.L_rhines = npx.sqrt(vs.sqrteke / npx.maximum(vs.beta[..., npx.newaxis], 1e-16))
+        vs.sqrteke = safe_sqrt(npx.maximum(0.0, vs.eke[:, :, :, vs.tau]))
+        vs.L_rhines = safe_sqrt(vs.sqrteke / npx.maximum(vs.beta[..., npx.newaxis], 1e-16))
         vs.eke_len = npx.maximum(
             settings.eke_lmin,
             npx.minimum(settings.eke_cross * vs.L_rossby[..., npx.newaxis], settings.eke_crhin * vs.L_rhines),
@@ -107,7 +107,10 @@ def integrate_eke_kernel(state):
     """
     forcing by dissipation by lateral friction and GM using TRM formalism or skew diffusion
     """
-    forc = vs.K_diss_gm + vs.K_diss_h - vs.P_diss_skew
+    forc = vs.K_diss_gm
+    if not settings.enable_store_lateral_friction_heat:
+        forc = forc + vs.K_diss_h
+    forc = forc - vs.P_diss_skew
 
     """
     store transfer due to isopycnal and horizontal mixing from dyn. enthalpy
@@ -173,7 +176,8 @@ def integrate_eke_kernel(state):
         * npx.maximum(500.0, vs.K_gm[:-1, :, :] + vs.K_gm[1:, :, :])
         * (vs.eke[1:, :, :, vs.tau] - vs.eke[:-1, :, :, vs.tau])
         / (vs.cost[npx.newaxis, :, npx.newaxis] * vs.dxu[:-1, npx.newaxis, npx.newaxis])
-        * vs.maskU[:-1, :, :],
+        * vs.maskW[:-1, :, :]
+        * vs.maskW[1:, :, :],
     )
     flux_east = update(flux_east, at[-1, :, :], 0.0)
     flux_north = update(
@@ -183,7 +187,8 @@ def integrate_eke_kernel(state):
         * npx.maximum(500.0, vs.K_gm[:, :-1, :] + vs.K_gm[:, 1:, :])
         * (vs.eke[:, 1:, :, vs.tau] - vs.eke[:, :-1, :, vs.tau])
         / vs.dyu[npx.newaxis, :-1, npx.newaxis]
-        * vs.maskV[:, :-1, :]
+        * vs.maskW[:, :-1, :]
+        * vs.maskW[:, 1:, :]
         * vs.cosu[npx.newaxis, :-1, npx.newaxis],
     )
     flux_north = update(flux_north, at[:, -1, :], 0.0)
@@ -203,13 +208,19 @@ def integrate_eke_kernel(state):
     """
     add tendency due to advection
     """
-    if settings.enable_eke_superbee_advection:
-        flux_east, flux_north, flux_top = advection.adv_flux_superbee_wgrid(state, vs.eke[:, :, :, vs.tau])
+    if settings.enable_eke_dst3_advection:
+        flux_east, flux_north, flux_top = advection.adv_flux_high_order_wgrid(state, vs.eke[..., vs.tau], "dst3")
+    elif settings.enable_eke_superbee_advection:
+        flux_east, flux_north, flux_top = advection.adv_flux_superbee_wgrid(state, vs.eke[..., vs.tau])
 
     if settings.enable_eke_upwind_advection:
         flux_east, flux_north, flux_top = advection.adv_flux_upwind_wgrid(state, vs.eke[:, :, :, vs.tau])
 
-    if settings.enable_eke_superbee_advection or settings.enable_eke_upwind_advection:
+    if (
+        settings.enable_eke_superbee_advection
+        or settings.enable_eke_upwind_advection
+        or settings.enable_eke_dst3_advection
+    ):
         vs.deke = update(
             vs.deke,
             at[2:-2, 2:-2, :, vs.tau],
@@ -230,18 +241,10 @@ def integrate_eke_kernel(state):
         vs.deke = update_add(
             vs.deke, at[:, :, -1, vs.tau], -(flux_top[:, :, -1] - flux_top[:, :, -2]) / (0.5 * vs.dzw[-1])
         )
-        """
-        Adam Bashforth time stepping
-        """
-        vs.eke = update_add(
-            vs.eke,
-            at[:, :, :, vs.taup1],
-            settings.dt_tracer
-            * (
-                (1.5 + settings.AB_eps) * vs.deke[:, :, :, vs.tau]
-                - (0.5 + settings.AB_eps) * vs.deke[:, :, :, vs.taum1]
-            ),
-        )
+        tendency = vs.deke[..., vs.tau]
+        if settings.enable_eke_AB_time_stepping:
+            tendency = (1.5 + settings.AB_eps) * tendency - (0.5 + settings.AB_eps) * vs.deke[..., vs.taum1]
+        vs.eke = update_add(vs.eke, at[..., vs.taup1], settings.dt_tracer * tendency)
 
         conditional_outputs.update(deke=vs.deke)
 

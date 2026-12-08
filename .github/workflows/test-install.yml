@@ -1,11 +1,7 @@
 name: Test installation
 
 on:
-  pull_request:
-
-  push:
-    branches:
-      - main
+  workflow_call:
 
 jobs:
   test-install:
