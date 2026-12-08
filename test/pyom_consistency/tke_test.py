@@ -33,6 +33,7 @@ PROBLEM_SETS_INTEGRATE = {
     "no-eke+idemix": dict(enable_eke=False, enable_idemix=True),
     "eke+no-idemix": dict(enable_eke=True, enable_idemix=False),
     "no-eke+no-idemix": dict(enable_eke=False, enable_idemix=False),
+    "friction-to-heat": dict(enable_eke=False, enable_idemix=False, enable_store_lateral_friction_heat=True),
     "dst3-euler": dict(
         enable_tke_superbee_advection=False,
         enable_tke_dst3_advection=True,

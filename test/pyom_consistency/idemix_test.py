@@ -45,8 +45,15 @@ PROBLEM_SETS = {
 }
 
 
-def test_set_idemix_parameter(pyom2_lib):
-    vs_state, pyom_obj = get_random_state(pyom2_lib, extra_settings=TEST_SETTINGS)
+@pytest.mark.parametrize("substeps", [1, 3])
+def test_set_idemix_parameter(pyom2_lib, substeps):
+    settings = {
+        **TEST_SETTINGS,
+        "enable_idemix_hor_diffusion": substeps == 1,
+        "enable_idemix_hor_diffusion_iter": substeps > 1,
+        "idemix_hor_diffusion_iter": substeps,
+    }
+    vs_state, pyom_obj = get_random_state(pyom2_lib, extra_settings=settings)
     vs_state.variables.update(idemix.set_idemix_parameter(vs_state))
     pyom_obj.set_idemix_parameter()
     compare_state(vs_state, pyom_obj)

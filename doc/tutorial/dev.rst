@@ -62,7 +62,6 @@ then run the suite from the Veros repository root with the resulting extension::
    $ pytest -v test/pyom_consistency --pyom2-lib /path/to/pyOM2/py_src/pyOM_code.cpython-314-x86_64-linux-gnu.so
 
 Use the same Python environment for the build and the tests.
-The suite covers hydrostatic Veros configurations with the original IDEMIX, TKE, and EKE closures.
 
 If you deliberately introduced breaking changes, you can disable them during testing by prefixing them with::
 
