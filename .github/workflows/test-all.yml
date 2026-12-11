@@ -81,7 +81,7 @@ jobs:
           # petsc4py needs Cython when built without isolation.
           pip install mpi4py nanobind "cython>=3.0.0"
           if [ ${{ matrix.backend }} == "jax" ]; then
-            pip install mpi4jax --no-build-isolation
+            pip install --no-build-isolation -r requirements_mpi_ad.txt
           fi
           pip install petsc==$PETSC_VERSION --no-build-isolation
           pip install petsc4py==$PETSC_VERSION --no-build-isolation

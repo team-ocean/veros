@@ -58,7 +58,8 @@ class Simulation(ACCBasicSetup):
         averages = state.diagnostics["averages"]
         averages.output_variables = ("temp",)
         averages.sampling_frequency = state.settings.dt_tracer
-        averages.output_frequency = 3 * state.settings.dt_tracer
+        # Records use the time before the step increments it.
+        averages.output_frequency = 2 * state.settings.dt_tracer
 
 
 sim = Simulation(
@@ -90,6 +91,7 @@ phase("Forward trajectory")
 advance = compile_serially(lambda carry: p.advance(carry, n_steps=3), c)
 final, records = advance(c)
 p.check_status(final)
+assert bool(records["averages"].valid[-1])
 del advance
 if rst.proc_num == 1:
     for _ in range(3):
