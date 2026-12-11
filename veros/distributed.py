@@ -97,21 +97,9 @@ def allreduce(buf, op, comm):
         from mpi4jax import allreduce
 
         if getattr(CURRENT_CONTEXT, "tracing", False):
-            import jax
-            import jax.numpy as jnp
-            from mpi4py import MPI
-            from veros._distributed_jax import numerical_communicator, sum_transfer
+            from veros._distributed_jax import numerical_communicator
 
-            if op == MPI.SUM and jnp.issubdtype(buf.dtype, jnp.inexact):
-                return sum_transfer(buf, comm)
-            host_comm = comm
-            comm = numerical_communicator(comm)
-            if op in (MPI.MAX, MPI.MIN) and jnp.issubdtype(buf.dtype, jnp.inexact):
-                value = allreduce(jax.lax.stop_gradient(buf), op=op, comm=comm)
-                winner = buf == value
-                count = allreduce(winner.astype(buf.dtype), op=MPI.SUM, comm=comm)
-                tangent_value = jnp.where(winner, buf - jax.lax.stop_gradient(buf), 0)
-                return value + sum_transfer(tangent_value, host_comm) / jnp.maximum(count, 1)
+            return allreduce(buf, op=op, comm=numerical_communicator(comm), sum_cotangents=True)
 
         buf = allreduce(buf, op=op, comm=comm)
         return buf
@@ -239,14 +227,8 @@ def get_process_neighbors(cyclic=False):
 
 @dist_context_only(noop_return_arg=0)
 def exchange_overlap(arr, var_grid, cyclic):
-    if getattr(CURRENT_CONTEXT, "tracing", False):
-        from veros._distributed_jax import halo_exchange
+    from veros.core.operators import numpy as npx, update, at
 
-        return halo_exchange(arr, var_grid, cyclic)
-    return _exchange_overlap(arr, var_grid, cyclic)
-
-
-def _overlap_slices(var_grid):
     # start west, go clockwise
     send_order = (
         "west",
@@ -278,7 +260,9 @@ def _overlap_slices(var_grid):
 
     if d1 not in SCATTERED_DIMENSIONS[0] and d1 not in SCATTERED_DIMENSIONS[1] and d2 not in SCATTERED_DIMENSIONS[1]:
         # neither x nor y dependent, nothing to do
-        return None
+        return arr
+
+    proc_neighbors = get_process_neighbors(cyclic)
 
     if d1 in SCATTERED_DIMENSIONS[0] and d2 in SCATTERED_DIMENSIONS[1]:
         overlap_slices_from = dict(
@@ -327,17 +311,12 @@ def _overlap_slices(var_grid):
             north=(slice(-2, None), Ellipsis),
         )
 
-    return send_order, recv_order, overlap_slices_from, overlap_slices_to
+    tracing = getattr(CURRENT_CONTEXT, "tracing", False)
+    if tracing:
+        from mpi4py import MPI
+        from veros._distributed_jax import numerical_communicator
 
-
-def _exchange_overlap(arr, var_grid, cyclic):
-    from veros.core.operators import numpy as npx, update, at
-
-    slices = _overlap_slices(var_grid)
-    if slices is None:
-        return arr
-    send_order, recv_order, overlap_slices_from, overlap_slices_to = slices
-    proc_neighbors = get_process_neighbors(cyclic)
+        comm = numerical_communicator(rs.mpi_comm)
 
     for send_dir, recv_dir in zip(send_order, recv_order):
         send_proc = proc_neighbors[send_dir]
@@ -352,15 +331,18 @@ def _exchange_overlap(arr, var_grid, cyclic):
         send_idx = overlap_slices_from[send_dir]
         send_arr = arr[send_idx]
 
-        if getattr(CURRENT_CONTEXT, "tracing", False):
-            from veros._distributed_jax import exchange
-
-            recv_arr = exchange(send_arr, recv_arr, recv_proc, send_proc)
+        if tracing:
+            recv_arr = sendrecv(
+                send_arr,
+                recv_arr,
+                source=MPI.PROC_NULL if recv_proc is None else recv_proc,
+                dest=MPI.PROC_NULL if send_proc is None else send_proc,
+                comm=comm,
+                recvtag=0,
+            )
             if recv_proc is not None:
                 arr = update(arr, at[recv_idx], recv_arr)
-            continue
-
-        if send_proc is None:
+        elif send_proc is None:
             recv_arr = recv(recv_arr, recv_proc, rs.mpi_comm)
             arr = update(arr, at[recv_idx], recv_arr)
         elif recv_proc is None:

@@ -40,6 +40,12 @@ def compilation_reasons(simulation, linear_solver=None):
     reasons = []
     if runtime_settings.backend != "jax":
         reasons.append("compiled integration requires the JAX backend")
+    elif runtime_state.proc_num > 1:
+        from inspect import signature
+        from mpi4jax import allreduce
+
+        if "sum_cotangents" not in signature(allreduce).parameters:
+            reasons.append("compiled MPI integration requires mpi4jax AD support (see requirements_mpi_ad.txt)")
     solver = runtime_settings.linear_solver if linear_solver is None else linear_solver
     if solver not in ("best", "scipy", "petsc", "scipy_jax"):
         raise ValueError("Unrecognized compiled linear_solver")

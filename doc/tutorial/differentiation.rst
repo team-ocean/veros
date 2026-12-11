@@ -195,7 +195,12 @@ existing ``control_*`` variable cannot also receive a setting override.
 MPI execution
 -------------
 
-Install the ``jax-mpi`` extra for the supported JAX and MPI Python dependencies.
+Compiled MPI execution uses the AD rules in mpi4jax. Until those rules are
+released, install the pinned mpi4jax revision from a Veros checkout::
+
+    python -m pip install -e '.[jax]' 'mpi4py>=4.1' 'setuptools>=82.0.1' wheel nanobind
+    python -m pip install --no-build-isolation -r requirements_mpi_ad.txt
+
 All ranks must use the same timestep count and integration options. Compiled
 hooks must support local execution; root-only gather and scatter are host
 operations and are rejected during numerical tracing.
@@ -212,8 +217,8 @@ explicitly through ``prepare_integrator(linear_solver=...)`` or
 pressure operator and solves the global system on every rank.
 
 PETSc callbacks share an ordering token with numerical MPI transfers on
-communicators prepared separately from host operations. Halo exchanges and
-collectives provide forward and reverse derivatives. PETSc derivatives solve
+communicators prepared separately from host operations. mpi4jax supplies the
+forward and reverse rules for halo exchanges and collectives. PETSc derivatives solve
 the fixed operator and its separately prepared transpose, including
 right-hand-side and boundary-value sensitivities. Numerical right-hand sides
 are normalized globally; failed solves set the integration failure status.
