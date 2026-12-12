@@ -69,7 +69,7 @@ def get_compiled_solver(state, linear_solver=None):
         raise ValueError("Compiled linear_solver must be 'best', 'petsc', or 'scipy_jax'")
     if linear_solver == "petsc" or (linear_solver == "best" and rst.proc_num > 1):
         try:
-            from veros.core.external.solvers.petsc_jax import CompiledPETScSolver
+            from veros.core.external.solvers.petsc_jax_ import CompiledPETScSolver
         except ImportError:
             if linear_solver == "petsc":
                 raise

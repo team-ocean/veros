@@ -79,7 +79,7 @@ sim.setup()
 p = sim.prepare_integrator(record_diagnostics=("averages",), checkpoint=True, linear_solver=implementation)
 c = p.pack(sim.state)
 if implementation == "petsc":
-    from veros.core.external.solvers.petsc_jax import CompiledPETScSolver
+    from veros.core.external.solvers.petsc_jax_ import CompiledPETScSolver
 
     assert isinstance(p._template._linear_solver, CompiledPETScSolver)
     if rst.proc_num > 1:
