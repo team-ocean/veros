@@ -72,6 +72,42 @@ def test_setup_flexible():
     sim.run()
 
 
+def test_setup_flexible_idemix():
+    import numpy as np
+
+    from veros.setups.global_flexible import GlobalFlexibleResolutionSetup
+    from veros.tools import interpolate
+
+    sim = GlobalFlexibleResolutionSetup(override=dict(nx=100, ny=50, enable_idemix=True))
+    sim.setup()
+    state = sim.state
+    vs = state.variables
+    owned = (slice(2, -2), slice(2, -2))
+    wet_columns = np.asarray(vs.maskW[owned][..., -1])
+
+    for forcing in (vs.forc_iw_bottom, vs.forc_iw_surface):
+        interior = np.asarray(forcing[owned])
+        assert np.all(np.isfinite(interior))
+        assert np.all(interior >= 0)
+        assert not np.any(interior[~wet_columns])
+        assert np.any(interior[wet_columns] > 0)
+
+    forcing_grid = tuple(sim._get_data(axis) for axis in ("xt", "yt"))
+    model_grid = (vs.xt[2:-2], vs.yt[2:-2])
+    area = np.asarray(vs.area_t[owned])
+    for flux, name, fraction in (
+        (vs.forc_iw_bottom, "tidal_energy", 1.0),
+        (vs.forc_iw_surface, "wind_energy", 0.2),
+    ):
+        interpolated = np.asarray(interpolate(forcing_grid, sim._get_data(name), model_grid))
+        expected_power = fraction * np.sum(interpolated * area * wet_columns)
+        actual_power = np.sum(np.asarray(flux[owned]) * area) * state.settings.rho_0
+        np.testing.assert_allclose(actual_power, expected_power, rtol=2e-6)
+
+    sim.step(state)
+    assert np.any(np.asarray(vs.E_iw[owned][..., vs.tau]) > 0)
+
+
 def test_setup_1deg():
     from veros.setups.global_1deg import GlobalOneDegreeSetup
 

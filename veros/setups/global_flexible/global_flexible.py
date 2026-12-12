@@ -5,6 +5,7 @@ import h5netcdf
 import scipy.ndimage
 
 from veros import veros_routine, veros_kernel, KernelOutput, VerosSetup, runtime_settings as rs, runtime_state as rst
+from veros.distributed import global_sum
 from veros.variables import Variable, allocate
 from veros.core.utilities import enforce_boundaries
 from veros.core.operators import numpy as npx, safe_sqrt, update, at
@@ -281,12 +282,24 @@ class GlobalFlexibleResolutionSetup(VerosSetup):
         vs.s_star = update(vs.s_star, at[2:-2, 2:-2, :], sss_data * vs.maskT[2:-2, 2:-2, -1, npx.newaxis])
 
         if settings.enable_idemix:
+            wet_columns = vs.maskW[2:-2, 2:-2, -1]
             tidal_energy_raw = self._get_data("tidal_energy", idx=data_subset)
-            tidal_energy_data = veros.tools.interpolate((xt_forc, yt_forc), tidal_energy_raw, t_grid[:-1])
-            mask_x, mask_y = (i + 2 for i in npx.indices((vs.nx, vs.ny)))
-            mask_z = npx.maximum(0, vs.kbot[2:-2, 2:-2] - 1)
-            tidal_energy_data[:, :] *= vs.maskW[mask_x, mask_y, mask_z] / vs.rho_0
-            vs.forc_iw_bottom[2:-2, 2:-2] = tidal_energy_data
+            tidal_energy = veros.tools.interpolate((xt_forc, yt_forc), tidal_energy_raw, t_grid[:-1]) * wet_columns
+            area = vs.area_t[2:-2, 2:-2]
+            # IDEMIX takes a wave energy source. Preserve the net tidal power when removing negative conversion.
+            net_power = global_sum(npx.sum(tidal_energy * area))
+            positive_tidal_energy = npx.maximum(tidal_energy, 0)
+            positive_power = global_sum(npx.sum(positive_tidal_energy * area))
+            scale = npx.maximum(net_power, 0) / positive_power if positive_power > 0 else 0.0
+            vs.forc_iw_bottom = update(
+                vs.forc_iw_bottom, at[2:-2, 2:-2], positive_tidal_energy * scale / settings.rho_0
+            )
+
+            wind_energy_raw = self._get_data("wind_energy", idx=data_subset)
+            wind_energy_data = veros.tools.interpolate((xt_forc, yt_forc), wind_energy_raw, t_grid[:-1])
+            vs.forc_iw_surface = update(
+                vs.forc_iw_surface, at[2:-2, 2:-2], 0.2 * wind_energy_data * wet_columns / settings.rho_0
+            )
 
         """
         Initialize penetration profile for solar radiation and store divergence in divpen
@@ -343,7 +356,7 @@ class GlobalFlexibleResolutionSetup(VerosSetup):
         if settings.enable_tke:
             average_vars += ["tke", "Prandtlnumber", "mxl", "tke_diss", "forc_tke_surface", "tke_surf_corr"]
         if settings.enable_idemix:
-            average_vars += ["E_iw", "forc_iw_surface", "iw_diss", "c0", "v0"]
+            average_vars += ["E_iw", "forc_iw_surface", "forc_iw_bottom", "iw_diss", "c0", "v0"]
         if settings.enable_eke:
             average_vars += ["eke", "K_gm", "L_rossby", "L_rhines"]
         diagnostics["averages"].output_variables = average_vars
