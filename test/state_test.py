@@ -1,14 +1,11 @@
 import pytest
 
-from veros.state import VerosSettings, VerosVariables, VerosState
+from veros.state import VerosSettings, VerosVariables, get_default_state
 
 
 @pytest.fixture
 def dummy_state():
-    from veros.variables import VARIABLES, DIM_TO_SHAPE_VAR
-    from veros.settings import SETTINGS
-
-    return VerosState(VARIABLES, SETTINGS, DIM_TO_SHAPE_VAR)
+    return get_default_state()
 
 
 @pytest.fixture
@@ -19,11 +16,7 @@ def dummy_settings():
 
 
 @pytest.fixture
-def dummy_variables():
-    from veros.variables import VARIABLES, DIM_TO_SHAPE_VAR
-    from veros.settings import SETTINGS
-
-    dummy_state = VerosState(VARIABLES, SETTINGS, DIM_TO_SHAPE_VAR)
+def dummy_variables(dummy_state):
     dummy_state.initialize_variables()
     return dummy_state.variables
 
