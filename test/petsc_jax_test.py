@@ -39,7 +39,7 @@ def test_petsc_operator_derivatives(streamfunction, monkeypatch):
     solver = prepared._template._linear_solver
     import gc
     import weakref
-    from veros.core.external.solvers.petsc_jax import CompiledPETScSolver
+    from veros.core.external.solvers.petsc_jax_ import CompiledPETScSolver
 
     dense = solver._matrix.copy().convert("dense")
     matrix = dense.getDenseArray().copy()
