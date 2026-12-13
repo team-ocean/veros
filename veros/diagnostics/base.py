@@ -19,6 +19,7 @@ class VerosDiagnostic(metaclass=abc.ABCMeta):
     output_variables = None
 
     var_meta = None  #: Metadata of internal variables
+    optional_restart_variables = ()  #: Accumulators absent in some restart files
     extra_dimensions = None  #: Dict of extra dimensions used in var_meta
     supports_compilation = False  #: Numerical methods support JAX tracing.
     observes_model = False  #: Diagnostic methods leave model variables and settings unchanged.

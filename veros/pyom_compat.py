@@ -43,6 +43,7 @@ VEROS_TO_PYOM_SETTING = dict(
     eke_transport_substeps=None,
     enable_eke_zero_floor=None,
     enable_tke_zero_floor=None,
+    enable_external_background_mixing_work=None,
 )
 
 # these are read-only
@@ -100,6 +101,7 @@ def pyom_from_state(state, pyom_obj, ignore_attrs=None, init_streamfunction=None
             "eke_transport_substeps",
             "enable_eke_zero_floor",
             "enable_tke_zero_floor",
+            "enable_external_background_mixing_work",
         )
         if state.settings.get(name)
     ]

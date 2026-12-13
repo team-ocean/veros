@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from veros.core import idemix, tke
+from veros.core import idemix, thermodynamics, tke
 from veros.state import get_default_state
 
 
@@ -98,3 +98,55 @@ def test_wave_loss_supplies_tke_with_diagnosed_floor(cold_waves):
         0,
         atol=1e-16,
     )
+
+
+@pytest.mark.parametrize("external_background", (False, True))
+def test_prescribed_mixing_work_with_no_available_tke(external_background):
+    state = get_default_state()
+    dt = 1800.0
+    with state.settings.unlock():
+        state.settings.update(
+            nx=2,
+            ny=2,
+            nz=3,
+            dt_mom=dt,
+            dt_tracer=dt,
+            eq_of_state_type=1,
+            enable_tke=True,
+            enable_tke_zero_floor=True,
+            enable_external_background_mixing_work=external_background,
+            kappaH_min=1e-4,
+        )
+    state.initialize_variables()
+    vs = state.variables
+    location = (2, 2)
+    centers = np.array([-50.0, -30.0, -10.0])
+    with vs.unlock():
+        vs.zt = centers
+        vs.dzt = vs.dzw = np.full(3, 20.0)
+        vs.ht = np.full(vs.ht.shape, 60.0)
+        vs.kbot = np.ones(vs.kbot.shape, dtype=np.int32)
+        vs.maskW = vs.maskT = np.ones(vs.maskW.shape, dtype=bool)
+        vs.temp = np.broadcast_to(np.array([3.0, 6.0, 9.0])[None, None, :, None], vs.temp.shape)
+        vs.salt = np.full(vs.salt.shape, 35.0)
+        vs.update(thermodynamics.calc_eq_of_state(state, vs.tau))
+    tke.set_tke_diffusivities(state)
+    with vs.unlock():
+        vs.update(thermodynamics.vertmix_tempsalt(state))
+        vs.update(thermodynamics.calc_eq_of_state(state, vs.taup1))
+        vs.update(thermodynamics.diag_P_diss_v(state))
+
+    density_change = np.asarray(vs.rho[location][..., vs.taup1] - vs.rho[location][..., vs.tau])
+    potential_energy_gain = state.settings.grav * 20.0 * centers @ density_change
+    assert potential_energy_gain > 0
+    tke.integrate_tke(state)
+
+    mass = state.settings.rho_0 * np.array([20.0, 20.0, 10.0])
+    floor_energy = dt * (mass @ np.asarray(vs.tke_floor_work[location]))
+    if external_background:
+        background_energy = dt * (mass @ np.asarray(vs.P_diss_background[location]))
+        np.testing.assert_allclose(background_energy, potential_energy_gain, rtol=2e-10)
+        assert floor_energy == 0.0
+    else:
+        np.testing.assert_allclose(floor_energy, potential_energy_gain, rtol=2e-10)
+    np.testing.assert_array_equal(np.asarray(vs.tke[location][..., vs.taup1]), 0.0)

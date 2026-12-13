@@ -13,6 +13,8 @@ def read_from_h5(dimensions, var_meta, infile, groupname, enable_cyclic_x):
     variables = {}
 
     for key, var in infile[groupname].items():
+        if key not in var_meta:
+            continue
         if not var_meta[key].dims:
             variables[key] = npx.array(var)
             continue
@@ -118,6 +120,8 @@ def read_restart(state):
                 try:
                     var_data = restart_data[key]
                 except KeyError:
+                    if key in diagnostic.optional_restart_variables:
+                        continue
                     raise RuntimeError(
                         f'No restart data found for variable {key} in {restart_filename} (from diagnostic "{diag_name}")'
                     ) from None

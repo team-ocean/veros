@@ -4,6 +4,10 @@ from veros.core import advection, utilities
 from veros.core.operators import update, update_add, at, for_loop, numpy as npx, safe_sqrt
 
 
+def _tke_viscosity(settings, mxl, sqrttke):
+    return npx.minimum(settings.kappaM_max, settings.c_k * mxl * sqrttke)
+
+
 @veros_routine
 def set_tke_diffusivities(state):
     vs = state.variables
@@ -70,7 +74,7 @@ def set_tke_diffusivities_kernel(state):
     calculate viscosity and diffusivity based on Prandtl number
     """
     vs.K_diss_v = utilities.enforce_boundaries(vs.K_diss_v, settings.enable_cyclic_x)
-    vs.kappaM = update(vs.kappaM, at[...], npx.minimum(settings.kappaM_max, settings.c_k * vs.mxl * vs.sqrttke))
+    vs.kappaM = update(vs.kappaM, at[...], _tke_viscosity(settings, vs.mxl, vs.sqrttke))
     Rinumber = update(
         Rinumber, at[...], vs.Nsqr[:, :, :, vs.tau] / npx.maximum(vs.K_diss_v / npx.maximum(1e-12, vs.kappaM), 1e-12)
     )
@@ -149,6 +153,21 @@ def integrate_tke_kernel(state):
     """
     if not settings.enable_store_cabbeling_heat:
         forc = forc - vs.P_diss_nonlin
+
+    if settings.enable_external_background_mixing_work:
+        # Surface buoyancy forcing has its own energy flux.
+        interior = (slice(2, -2), slice(2, -2), slice(None, -1))
+        total_diffusivity = vs.kappaH[interior]
+        tke_diffusivity = _tke_viscosity(settings, vs.mxl[interior], vs.sqrttke[interior]) / vs.Prandtlnumber[interior]
+        background_fraction = npx.maximum(total_diffusivity - tke_diffusivity, 0) / npx.where(
+            total_diffusivity > 0, total_diffusivity, 1
+        )
+        background_fraction = background_fraction * vs.maskW[interior]
+        background_work = background_fraction * vs.P_diss_v[interior]
+        if not settings.enable_store_cabbeling_heat:
+            background_work = background_work + background_fraction * vs.P_diss_nonlin[interior]
+        forc = update_add(forc, at[interior], background_work)
+        conditional_outputs["P_diss_background"] = update(vs.P_diss_background, at[interior], background_work)
 
     """
     transfer part of dissipation of EKE to TKE
