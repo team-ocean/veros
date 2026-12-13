@@ -68,7 +68,9 @@ class GlobalFourDegreeSetup(VerosSetup):
         settings.kappaM_min = 2e-4
         settings.kappaH_min = 2e-5
         settings.enable_kappaH_profile = True
+        settings.enable_external_background_mixing_work = True
         settings.enable_tke_superbee_advection = True
+        settings.enable_tke_zero_floor = True
 
         settings.enable_eke = True
         settings.eke_k_max = 1e4

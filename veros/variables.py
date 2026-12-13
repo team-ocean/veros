@@ -797,6 +797,12 @@ VARIABLES = {
         "Numerical correction applied to nonnegative turbulent kinetic energy",
         active=lambda settings: settings.enable_tke and settings.enable_tke_zero_floor,
     ),
+    "P_diss_background": Variable(
+        "External work of background vertical tracer diffusion",
+        W_GRID,
+        "m^2/s^3",
+        active=lambda settings: settings.enable_tke and settings.enable_external_background_mixing_work,
+    ),
     "tke_surf_corr": Variable(
         "Correction of TKE surface flux",
         T_HOR,

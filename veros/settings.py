@@ -114,6 +114,9 @@ SETTINGS = {
     "enable_idemix_upwind_advection": Setting(False, bool, ""),
     # TKE
     "enable_tke": Setting(False, bool, ""),
+    "enable_external_background_mixing_work": Setting(
+        False, bool, "Treat the work of prescribed background vertical tracer diffusion as external"
+    ),
     "c_k": Setting(0.1, float, ""),
     "c_eps": Setting(0.7, float, ""),
     "alpha_tke": Setting(1.0, float, ""),
@@ -169,6 +172,8 @@ SETTINGS = {
 
 
 def check_setting_conflicts(settings):
+    if settings.enable_external_background_mixing_work and not settings.enable_tke:
+        raise ValueError("External background mixing work requires TKE")
     if settings.enable_tke_zero_floor and not settings.enable_tke:
         raise ValueError("The TKE zero floor requires TKE")
     if settings.enable_eke_zero_floor and not settings.eke_transport_substeps:

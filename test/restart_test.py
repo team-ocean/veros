@@ -1,4 +1,6 @@
 import os
+
+import h5py
 import numpy as np
 import pytest
 
@@ -43,6 +45,7 @@ def test_restart(tmpdir, energy_floors):
             enable_eke_zero_floor=True,
             enable_tke=True,
             enable_tke_zero_floor=True,
+            enable_external_background_mixing_work=True,
             enable_idemix=True,
         )
 
@@ -116,3 +119,21 @@ def test_restart(tmpdir, energy_floors):
                 continue
 
             check_diag_var(diag, var)
+
+    if energy_floors:
+        added_accumulators = ("tke_floor_work_m", "eke_floor_work_m", "background_mixing_work_m")
+        with h5py.File(restart_file, "r+") as checkpoint:
+            for name in added_accumulators:
+                del checkpoint["energy"][name]
+
+        old_restart = RestartSetup(
+            override=dict(
+                identifier="ACC_old_restart",
+                restart_input_filename=restart_file,
+                dt_tracer=dt_tracer,
+                **energy_settings,
+            )
+        )
+        old_restart.setup()
+        for name in added_accumulators:
+            assert old_restart.state.diagnostics["energy"].variables.get(name) == 0
