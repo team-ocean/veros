@@ -64,6 +64,9 @@ class ACCBasicSetup(VerosSetup):
         settings.kappaH_min = 2e-5
         settings.enable_Prandtl_tke = False
         settings.enable_kappaH_profile = True
+        if self.override_settings.get("enable_tke", settings.enable_tke):
+            settings.enable_external_background_mixing_work = True
+            settings.enable_tke_zero_floor = True
 
         settings.K_gm_0 = 1000.0
         settings.enable_eke = False

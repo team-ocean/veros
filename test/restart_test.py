@@ -36,7 +36,10 @@ def test_restart(tmpdir, energy_floors):
 
     dt_tracer = 1800 if energy_floors else 86_400 / 2
     restart_file = "restart.h5"
-    energy_settings = {}
+    energy_settings = dict(
+        enable_tke_zero_floor=energy_floors,
+        enable_external_background_mixing_work=energy_floors,
+    )
     if energy_floors:
         energy_settings.update(
             enable_eke=True,
@@ -44,8 +47,6 @@ def test_restart(tmpdir, energy_floors):
             eke_transport_substeps=1,
             enable_eke_zero_floor=True,
             enable_tke=True,
-            enable_tke_zero_floor=True,
-            enable_external_background_mixing_work=True,
             enable_idemix=True,
         )
 
