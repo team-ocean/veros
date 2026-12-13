@@ -26,6 +26,8 @@ class ACCTest(ACCSetup):
         # do not exist in pyOM
         settings.kappaH_min = 0.0
         settings.enable_kappaH_profile = False
+        settings.enable_external_background_mixing_work = False
+        settings.enable_tke_zero_floor = False
         settings.enable_Prandtl_tke = True
         settings.enable_take_P_diss_adv_from_tke = False
 
