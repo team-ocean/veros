@@ -74,6 +74,9 @@ class GlobalFlexibleResolutionSetup(VerosSetup):
         settings.kappaH_min = 2e-5
         settings.enable_kappaH_profile = True
         settings.enable_tke_superbee_advection = True
+        if self.override_settings.get("enable_tke", settings.enable_tke):
+            settings.enable_external_background_mixing_work = True
+            settings.enable_tke_zero_floor = True
 
         # eke
         settings.enable_eke = True
