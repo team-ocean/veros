@@ -40,6 +40,9 @@ VEROS_TO_PYOM_SETTING = dict(
     enable_idemix_upwind_advection=None,
     enable_tke_upwind_advection=None,
     enable_eke_upwind_advection=None,
+    eke_transport_substeps=None,
+    enable_eke_zero_floor=None,
+    enable_tke_zero_floor=None,
 )
 
 # these are read-only
@@ -90,7 +93,14 @@ def pyom_from_state(state, pyom_obj, ignore_attrs=None, init_streamfunction=None
 
     unsupported = [
         name
-        for name in ("enable_idemix_upwind_advection", "enable_tke_upwind_advection", "enable_eke_upwind_advection")
+        for name in (
+            "enable_idemix_upwind_advection",
+            "enable_tke_upwind_advection",
+            "enable_eke_upwind_advection",
+            "eke_transport_substeps",
+            "enable_eke_zero_floor",
+            "enable_tke_zero_floor",
+        )
         if state.settings.get(name)
     ]
     if unsupported:
