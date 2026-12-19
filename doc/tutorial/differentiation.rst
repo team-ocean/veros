@@ -146,15 +146,17 @@ do not reconnect derivatives to the computation that produced the file.
 Changing restart paths, the identifier, or description does not require
 repreparation.
 
-Dynamic physical parameters
+Runtime physical parameters
 ---------------------------
 
-Use scalar floating setting overrides to test candidate coefficients. For
-example, differentiate a temperature objective with respect to the background
-tracer diffusivity ``kappaH_0`` with TKE disabled::
+Pass scalar floating setting overrides through ``parameters=``. Use ``step``
+to supply values for one timestep or ``advance`` to apply the same values
+throughout a segment. Kernels and hooks read the effective values through
+``state.settings``. Supply overrides again on each continuation call. Changing
+values reuses the compiled step when the names and normalized dtypes match.
 
-    import jax
-    import jax.numpy as jnp
+For example, disable TKE and increase the prescribed background tracer
+diffusivity ``kappaH_0`` after two hours of model time::
 
     settings = dict(nx=16, ny=16, dt_mom=600, dt_tracer=600, enable_tke=False)
     simulation = ACCBasicSetup(override=settings)
@@ -162,20 +164,11 @@ tracer diffusivity ``kappaH_0`` with TKE disabled::
     prepared = simulation.prepare_integrator(record_diagnostics=())
     initial = prepared.pack(simulation.state)
 
-    def loss(kappaH):
-        final, _ = prepared.advance(
-            initial, n_steps=24, parameters={"kappaH_0": kappaH}, final_only=True
-        )
-        vs = final.variables
-        return jnp.sum(vs.temp[2:-2, 2:-2, :, vs.tau] ** 2)
-
-    sensitivity = jax.grad(loss)(simulation.state.settings.kappaH_0)
-
-Kernels and hooks read overrides through ``state.settings``. Host settings and
-the continuation state retain their original values. Pass overrides to each
-continuation call. The same names, shapes, and normalized dtype reuse the
-compiled step. Changing the names creates a new signature. A setting unused by
-the enabled physics has zero sensitivity.
+    carry = initial
+    for _ in range(24):
+        diffusivity = 1e-5 if float(carry.variables.time) < 2 * 3600 else 2e-5
+        carry, _ = prepared.step(carry, parameters={"kappaH_0": diffusivity})
+    prepared.check_status(carry)
 
 Overrides reject nonfloating settings, nonscalar values, and settings that
 define frozen grid data, reference constants, or schedules: ``pi``, ``radius``,
@@ -188,6 +181,21 @@ or rebuild a fixed pressure operator.
 With neutral diffusion enabled, overrides of ``K_iso_0`` or ``iso_slopec``
 are checked against the isoneutral stability criterion before stepping.
 Use ``prepared.check_status(final)`` on the host to report a failed trajectory.
+
+To estimate sensitivity to a single diffusivity, pass that value to
+``advance`` inside a differentiated objective::
+
+    import jax
+    import jax.numpy as jnp
+
+    def loss(diffusivity):
+        final, _ = prepared.advance(
+            initial, n_steps=24, parameters={"kappaH_0": diffusivity}, final_only=True
+        )
+        vs = final.variables
+        return jnp.sum(vs.temp[2:-2, 2:-2, :, vs.tau] ** 2)
+
+    sensitivity = jax.grad(loss)(simulation.state.settings.kappaH_0)
 
 For a calibrated run, save the fitted diffusivity in the run configuration
 alongside the restart file. For example, after fitting ``kappaH_0``, save it
