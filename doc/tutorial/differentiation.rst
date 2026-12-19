@@ -75,8 +75,9 @@ Differentiate an objective through the continuation state::
     sensitivity = jax.grad(objective)(1.0)
 
 ``t_star`` is the restoring target used by the ACC basic setup. Other setups have
-their own forcing variables. Integer indices, grid topology, settings, diagnostic
-schedules, and hooks are fixed at preparation. Reprepare after changing them.
+their own forcing variables. Integer indices, grid topology, fixed settings,
+diagnostic schedules, and hooks are captured at preparation. Reprepare after
+changing them. Floating step-time settings can be overridden as described below.
 For the same shapes and dtypes, changing model arrays reuses the compiled step.
 ``checkpoint=True`` recomputes step intermediates during reverse differentiation.
 
@@ -144,3 +145,74 @@ when that ratio is integral. Restart reads and writes are host operations and
 do not reconnect derivatives to the computation that produced the file.
 Changing restart paths, the identifier, or description does not require
 repreparation.
+
+Dynamic physical parameters
+---------------------------
+
+Use scalar floating setting overrides to test candidate coefficients. For
+example, differentiate a temperature objective with respect to the background
+tracer diffusivity ``kappaH_0`` with TKE disabled::
+
+    import jax
+    import jax.numpy as jnp
+
+    settings = dict(nx=16, ny=16, dt_mom=600, dt_tracer=600, enable_tke=False)
+    simulation = ACCBasicSetup(override=settings)
+    simulation.setup()
+    prepared = simulation.prepare_integrator(record_diagnostics=())
+    initial = prepared.pack(simulation.state)
+
+    def loss(kappaH):
+        final, _ = prepared.advance(
+            initial, n_steps=24, parameters={"kappaH_0": kappaH}, final_only=True
+        )
+        vs = final.variables
+        return jnp.sum(vs.temp[2:-2, 2:-2, :, vs.tau] ** 2)
+
+    sensitivity = jax.grad(loss)(simulation.state.settings.kappaH_0)
+
+Kernels and hooks read overrides through ``state.settings``. Host settings and
+the continuation state retain their original values. Pass overrides to each
+continuation call. The same names, shapes, and normalized dtype reuse the
+compiled step. Changing the names creates a new signature. A setting unused by
+the enabled physics has zero sensitivity.
+
+Overrides reject nonfloating settings, nonscalar values, and settings that
+define frozen grid data, reference constants, or schedules: ``pi``, ``radius``,
+``degtom``, ``omega``, ``x_origin``, ``y_origin``, ``rho_0``, ``grav``,
+``dt_mom``, ``dt_tracer``, ``runlen``, and ``restart_frequency``. Setup and
+plugin authors must list additional settings used to prepare cached data in
+``prepare_integrator(fixed_parameters=(...))``. Overrides do not rerun setup
+or rebuild a fixed pressure operator.
+
+With neutral diffusion enabled, overrides of ``K_iso_0`` or ``iso_slopec``
+are checked against the isoneutral stability criterion before stepping.
+Use ``prepared.check_status(final)`` on the host to report a failed trajectory.
+
+For a calibrated run, save the fitted diffusivity in the run configuration
+alongside the restart file. For example, after fitting ``kappaH_0``, save it
+with the other setup overrides::
+
+    import json
+    from pathlib import Path
+
+    config_path = Path("acc_calibrated.json")
+    config = {**settings, "identifier": "acc_calibrated", "kappaH_0": float(fitted_kappaH)}
+    config_path.write_text(json.dumps(config))
+    calibrated = ACCBasicSetup(override=config)
+    calibrated.setup()
+    calibrated.run_compiled(n_steps=24)
+
+When resuming, load that configuration and supply the restart file. Give the
+resumed run its own identifier so it writes to new diagnostic files::
+
+    config = json.loads(config_path.read_text())
+    resumed = ACCBasicSetup(
+        override={
+            **config,
+            "identifier": "acc_calibrated_continued",
+            "restart_input_filename": "acc_calibrated_0024.restart.h5",
+        }
+    )
+    resumed.setup()
+    resumed.run_compiled(n_steps=24)
