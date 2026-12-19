@@ -281,8 +281,6 @@ class PreparedIntegrator:
                 raise TypeError(f"Setting {name!r} is not a floating-point setting")
             if name in self._fixed_parameters:
                 raise ValueError(f"Setting {name!r} depends on fixed preparation data or schedules")
-            if f"control_{name}" in self._template.variables:
-                raise ValueError(f"Setting {name!r} already has a variable control; use only one control path")
             value = jnp.asarray(value)
             if value.ndim or not jnp.issubdtype(value.dtype, jnp.floating):
                 raise TypeError(f"Parameter {name!r} must be a floating-point scalar")
@@ -428,6 +426,17 @@ class PreparedIntegrator:
             )
 
         with tracing_context():
+            settings = self._template.settings
+            if settings.enable_neutral_diffusion and parameters and {"K_iso_0", "iso_slopec"}.intersection(parameters):
+                slope_limit = isoneutral.isoneutral_slope_limit(
+                    carry.variables, parameters.get("K_iso_0", settings.K_iso_0), settings.dt_tracer
+                )
+                slope_cutoff = parameters.get("iso_slopec", settings.iso_slopec)
+                failed = (carry.failure_code == 0) & ~(slope_limit >= slope_cutoff)
+                carry = carry._replace(
+                    failure_code=jnp.where(failed, 4, carry.failure_code),
+                    failed_iteration=jnp.where(failed, carry.variables.itt + 1, carry.failed_iteration),
+                )
             return jax.lax.cond(
                 carry.failure_code == 0,
                 advance,
@@ -485,6 +494,7 @@ class PreparedIntegrator:
                 1: "solution diverged",
                 2: "linear solver did not converge",
                 3: "CFL number is not finite",
+                4: "isoneutral slope exceeds the stability limit",
             }[code]
             raise RuntimeError(f"{reason} at iteration {int(carry.failed_iteration)}")
 

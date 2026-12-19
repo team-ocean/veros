@@ -149,19 +149,27 @@ repreparation.
 Dynamic physical parameters
 ---------------------------
 
-Pass scalar floating setting overrides to a pure timestep or trajectory::
+Use scalar floating setting overrides to test candidate coefficients. For
+example, differentiate a temperature objective with respect to the background
+tracer diffusivity ``kappaH_0`` with TKE disabled::
 
+    import jax
     import jax.numpy as jnp
 
-    def loss(parameters):
+    settings = dict(nx=16, ny=16, dt_mom=600, dt_tracer=600, enable_tke=False)
+    simulation = ACCBasicSetup(override=settings)
+    simulation.setup()
+    prepared = simulation.prepare_integrator(record_diagnostics=())
+    initial = prepared.pack(simulation.state)
+
+    def loss(kappaH):
         final, _ = prepared.advance(
-            initial, n_steps=24, parameters=parameters, final_only=True
+            initial, n_steps=24, parameters={"kappaH_0": kappaH}, final_only=True
         )
         vs = final.variables
         return jnp.sum(vs.temp[2:-2, 2:-2, :, vs.tau] ** 2)
 
-    parameters = {"c_k": jnp.array(0.1), "c_eps": jnp.array(0.7)}
-    sensitivity = jax.grad(loss)(parameters)
+    sensitivity = jax.grad(loss)(simulation.state.settings.kappaH_0)
 
 Kernels and hooks read overrides through ``state.settings``. Host settings and
 the continuation state retain their original values. Pass overrides to each
@@ -177,15 +185,34 @@ plugin authors must list additional settings used to prepare cached data in
 ``prepare_integrator(fixed_parameters=(...))``. Overrides do not rerun setup
 or rebuild a fixed pressure operator.
 
-Register restart-persistent scalar controls at construction when they should
-travel with the model state::
+With neutral diffusion enabled, overrides of ``K_iso_0`` or ``iso_slopec``
+are checked against the isoneutral stability criterion before stepping.
+Use ``prepared.check_status(final)`` on the host to report a failed trajectory.
 
-    simulation = ACCBasicSetup(
-        control_parameters=("kappaH_0", "kappaM_0", "K_iso_0", "K_gm_0")
+For a calibrated run, save the fitted diffusivity in the run configuration
+alongside the restart file. For example, after fitting ``kappaH_0``, save it
+with the other setup overrides::
+
+    import json
+    from pathlib import Path
+
+    config_path = Path("acc_calibrated.json")
+    config = {**settings, "identifier": "acc_calibrated", "kappaH_0": float(fitted_kappaH)}
+    config_path.write_text(json.dumps(config))
+    calibrated = ACCBasicSetup(override=config)
+    calibrated.setup()
+    calibrated.run_compiled(n_steps=24)
+
+When resuming, load that configuration and supply the restart file. Give the
+resumed run its own identifier so it writes to new diagnostic files::
+
+    config = json.loads(config_path.read_text())
+    resumed = ACCBasicSetup(
+        override={
+            **config,
+            "identifier": "acc_calibrated_continued",
+            "restart_input_filename": "acc_calibrated_0024.restart.h5",
+        }
     )
-
-These create variables named ``control_kappaH_0`` and so on, initialized from
-the corresponding settings. Replace those leaves with ``replace_variables``
-to differentiate the parameterization. Constant diffusivity controls are used
-when their prognostic TKE/EKE parameterization is disabled. A setting with an
-existing ``control_*`` variable cannot also receive a setting override.
+    resumed.setup()
+    resumed.run_compiled(n_steps=24)

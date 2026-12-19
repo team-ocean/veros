@@ -269,25 +269,25 @@ def isoneutral_diag_streamfunction(state):
     vs.update(isoneutral_diag_streamfunction_kernel(state))
 
 
+def isoneutral_slope_limit(vs, diffusivity, dt_tracer):
+    """Return the maximum isoneutral slope allowed by the linear stability criterion."""
+    ft1 = 1.0 / (4.0 * diffusivity * dt_tracer + 1e-20)
+    delta1a = npx.min(
+        vs.dxt[2:-2, npx.newaxis, npx.newaxis]
+        * npx.abs(vs.cost[npx.newaxis, 2:-2, npx.newaxis])
+        * vs.dzt[npx.newaxis, npx.newaxis, :]
+        * ft1
+    )
+    delta1b = npx.min(vs.dyt[npx.newaxis, 2:-2, npx.newaxis] * vs.dzt[npx.newaxis, npx.newaxis, :] * ft1)
+    return npx.minimum(vs.dzt[0] * ft1 * vs.dxt[-1] * npx.abs(vs.cost[-1]), npx.minimum(delta1a, delta1b))
+
+
 @veros_routine
 def check_isoneutral_slope_crit(state):
-    """
-    check linear stability criterion from Griffies et al
-    """
-    vs = state.variables
+    """Check the linear stability criterion from Griffies et al."""
     settings = state.settings
-
-    epsln = 1e-20
     if settings.enable_neutral_diffusion:
-        ft1 = 1.0 / (4.0 * settings.K_iso_0 * settings.dt_tracer + epsln)
-        delta1a = npx.min(
-            vs.dxt[2:-2, npx.newaxis, npx.newaxis]
-            * npx.abs(vs.cost[npx.newaxis, 2:-2, npx.newaxis])
-            * vs.dzt[npx.newaxis, npx.newaxis, :]
-            * ft1
-        )
-        delta1b = npx.min(vs.dyt[npx.newaxis, 2:-2, npx.newaxis] * vs.dzt[npx.newaxis, npx.newaxis, :] * ft1)
-        delta_iso1 = min(vs.dzt[0] * ft1 * vs.dxt[-1] * abs(vs.cost[-1]), min(delta1a, delta1b))
+        delta_iso1 = isoneutral_slope_limit(state.variables, settings.K_iso_0, settings.dt_tracer)
 
         logger.info("Diffusion grid factor delta_iso1 = {}", float(delta_iso1))
         if delta_iso1 < settings.iso_slopec:
