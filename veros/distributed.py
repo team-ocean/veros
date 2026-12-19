@@ -81,6 +81,11 @@ def bcast(buf, comm, root=0):
     if rs.backend == "jax":
         from mpi4jax import bcast
 
+        if getattr(CURRENT_CONTEXT, "tracing", False):
+            from veros._distributed_jax import numerical_communicator
+
+            comm = numerical_communicator(comm)
+
         buf = bcast(buf, root=root, comm=comm)
         return buf
 
@@ -90,6 +95,11 @@ def bcast(buf, comm, root=0):
 def allreduce(buf, op, comm):
     if rs.backend == "jax":
         from mpi4jax import allreduce
+
+        if getattr(CURRENT_CONTEXT, "tracing", False):
+            from veros._distributed_jax import numerical_communicator
+
+            return allreduce(buf, op=op, comm=numerical_communicator(comm), sum_cotangents=True)
 
         buf = allreduce(buf, op=op, comm=comm)
         return buf
@@ -301,6 +311,13 @@ def exchange_overlap(arr, var_grid, cyclic):
             north=(slice(-2, None), Ellipsis),
         )
 
+    tracing = getattr(CURRENT_CONTEXT, "tracing", False)
+    if tracing:
+        from mpi4py import MPI
+        from veros._distributed_jax import numerical_communicator
+
+        comm = numerical_communicator(rs.mpi_comm)
+
     for send_dir, recv_dir in zip(send_order, recv_order):
         send_proc = proc_neighbors[send_dir]
         recv_proc = proc_neighbors[recv_dir]
@@ -314,7 +331,18 @@ def exchange_overlap(arr, var_grid, cyclic):
         send_idx = overlap_slices_from[send_dir]
         send_arr = arr[send_idx]
 
-        if send_proc is None:
+        if tracing:
+            recv_arr = sendrecv(
+                send_arr,
+                recv_arr,
+                source=MPI.PROC_NULL if recv_proc is None else recv_proc,
+                dest=MPI.PROC_NULL if send_proc is None else send_proc,
+                comm=comm,
+                recvtag=0,
+            )
+            if recv_proc is not None:
+                arr = update(arr, at[recv_idx], recv_arr)
+        elif send_proc is None:
             recv_arr = recv(recv_arr, recv_proc, rs.mpi_comm)
             arr = update(arr, at[recv_idx], recv_arr)
         elif recv_proc is None:
@@ -345,7 +373,7 @@ def _memoize(function):
 
 
 @_memoize
-def _mpi_comm_along_axis(comm, procs, rank):
+def _mpi_comm_along_axis(comm, procs, rank, axis):
     return comm.Split(procs, rank)
 
 
@@ -359,7 +387,7 @@ def _reduce(arr, op, axis=None):
         assert axis in (0, 1)
         pi = proc_rank_to_index(rst.proc_rank)
         other_axis = 1 - axis
-        comm = _mpi_comm_along_axis(rs.mpi_comm, pi[other_axis], rst.proc_rank)
+        comm = _mpi_comm_along_axis(rs.mpi_comm, pi[other_axis], rst.proc_rank, axis)
 
     if npx.isscalar(arr):
         squeeze = True
@@ -484,6 +512,8 @@ def _gather_xy(nx, ny, arr):
 
 @dist_context_only(noop_return_arg=0)
 def gather(arr, dimensions, var_grid):
+    if getattr(CURRENT_CONTEXT, "tracing", False):
+        raise RuntimeError("Root-only gather is a host operation inside a compiled integration")
     nx, ny = dimensions["xt"], dimensions["yt"]
 
     if var_grid is None:
@@ -583,6 +613,8 @@ def _scatter_xy(nx, ny, arr):
 
 @dist_context_only(noop_return_arg=0)
 def scatter(arr, dimensions, var_grid):
+    if getattr(CURRENT_CONTEXT, "tracing", False):
+        raise RuntimeError("Root-only scatter is a host operation inside a compiled integration")
     from veros.core.operators import numpy as npx
 
     if var_grid is None:
