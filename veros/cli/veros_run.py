@@ -71,6 +71,8 @@ def run(setup_file, *args, **kwargs):
     for setting in runtime_setting_kwargs:
         setattr(runtime_settings, setting, kwargs.pop(setting))
 
+    if compiled_solver is not None:
+        runtime_settings.linear_solver = compiled_solver
     runtime_settings.setup_file = setup_file
 
     # determine setup class from given Python file
@@ -97,8 +99,6 @@ def run(setup_file, *args, **kwargs):
     run_kwargs = {}
     if execution != "auto":
         run_kwargs["execution"] = execution
-    if compiled_solver is not None:
-        run_kwargs["linear_solver"] = compiled_solver
     if run_kwargs:
         try:
             inspect.signature(sim.run).bind(**run_kwargs)
@@ -166,7 +166,7 @@ def run(setup_file, *args, **kwargs):
 @click.option(
     "--compiled-solver",
     type=click.Choice(["best", "petsc", "scipy_jax"]),
-    help="Override the linear solver for compiled integration",
+    hidden=True,
 )
 @click.option(
     "--float-type",

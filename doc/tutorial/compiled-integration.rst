@@ -45,8 +45,9 @@ Run a model on a 2 by 2 process grid::
 The default linear solver setting, ``best``, selects PETSc for distributed
 compiled runs when available and uses replicated JAX solves otherwise.
 Set ``VEROS_LINEAR_SOLVER=petsc`` or ``VEROS_LINEAR_SOLVER=scipy_jax`` before
-launch to select a solver explicitly. The replicated JAX solver stores
-and solves the global pressure system on each rank.
+launch to select a solver explicitly. In Python, set
+``runtime_settings.linear_solver`` before setup. The replicated JAX solver
+stores and solves the global pressure system on each rank.
 
 All ranks must use the same timestep count, parameter names, and integration
 options. Compiled hooks must operate on rank-local data. Parallel file

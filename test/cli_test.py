@@ -158,23 +158,23 @@ def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtim
             pass
 
         def setup(self):
-            calls.append("setup")
+            calls.append(("setup", runtime_options.linear_solver))
 
         def run(self, **kwargs):
-            calls.append(kwargs)
+            calls.append(("run", runtime_options.linear_solver, kwargs))
 
     setup = tmp_path / "setup.py"
     setup.write_text("")
     monkeypatch.setattr(veros.cli.veros_run, "_import_from_file", lambda path: SimpleNamespace(Setup=Setup))
     object.__setattr__(runtime_options, "__locked__", False)
+    runtime_options.linear_solver = "scipy_jax"
     result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", *options])
     assert result.exit_code == 0, result.output
     expected = {}
     if execution != "auto":
         expected["execution"] = execution
-    if solver is not None:
-        expected["linear_solver"] = solver
-    assert calls == ["setup", expected]
+    chosen_solver = solver or "scipy_jax"
+    assert calls == [("setup", chosen_solver), ("run", chosen_solver, expected)]
 
 
 @pytest.mark.parametrize("backend", ("numpy", "jax"))
