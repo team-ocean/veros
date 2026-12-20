@@ -52,9 +52,6 @@ def run(setup_file, *args, **kwargs):
         if execution == "eager":
             raise click.UsageError("--compiled conflicts with --execution eager")
         execution = "compiled"
-    compiled_solver = kwargs.pop("compiled_solver", None)
-    if compiled_solver is not None and execution != "compiled":
-        raise click.UsageError("--compiled-solver requires --compiled")
     if execution == "compiled" and kwargs["backend"] != "jax":
         raise click.UsageError("--compiled requires --backend jax")
 
@@ -71,8 +68,6 @@ def run(setup_file, *args, **kwargs):
     for setting in runtime_setting_kwargs:
         setattr(runtime_settings, setting, kwargs.pop(setting))
 
-    if compiled_solver is not None:
-        runtime_settings.linear_solver = compiled_solver
     runtime_settings.setup_file = setup_file
 
     # determine setup class from given Python file
@@ -162,11 +157,6 @@ def run(setup_file, *args, **kwargs):
     default="auto",
     show_default=True,
     help="Select automatic, compiled, or ordinary execution",
-)
-@click.option(
-    "--compiled-solver",
-    type=click.Choice(["best", "petsc", "scipy_jax"]),
-    hidden=True,
 )
 @click.option(
     "--float-type",

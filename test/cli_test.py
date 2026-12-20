@@ -128,23 +128,24 @@ def test_compiled_requires_jax(runner, tmp_path):
     assert "--compiled requires --backend jax" in result.output
 
 
-def test_compiled_solver_requires_compiled(runner, tmp_path):
+def test_cli_rejects_removed_compiled_solver_option(runner, tmp_path):
     setup = tmp_path / "setup.py"
     setup.write_text("")
-    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--compiled-solver", "scipy_jax"])
+    result = runner.invoke(
+        veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--compiled", "--compiled-solver", "scipy_jax"]
+    )
     assert result.exit_code == 2
-    assert "--compiled-solver requires --compiled" in result.output
+    assert "No such option" in result.output
+    assert "--compiled-solver" in result.output
 
 
 @pytest.mark.parametrize(
     "options, execution, solver",
     [
-        ([], "auto", None),
-        (["--execution", "eager"], "eager", None),
-        (["--execution", "compiled"], "compiled", None),
-        (["--compiled"], "compiled", None),
-        (["--execution", "compiled", "--compiled-solver", "scipy_jax"], "compiled", "scipy_jax"),
-        (["--execution", "compiled", "--compiled-solver", "petsc"], "compiled", "petsc"),
+        ([], "auto", "best"),
+        (["--execution", "eager"], "eager", "scipy"),
+        (["--execution", "compiled"], "compiled", "petsc"),
+        (["--compiled"], "compiled", "scipy_jax"),
     ],
 )
 def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtime_options, options, execution, solver):
@@ -167,14 +168,13 @@ def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtim
     setup.write_text("")
     monkeypatch.setattr(veros.cli.veros_run, "_import_from_file", lambda path: SimpleNamespace(Setup=Setup))
     object.__setattr__(runtime_options, "__locked__", False)
-    runtime_options.linear_solver = "scipy_jax"
+    runtime_options.linear_solver = solver
     result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", *options])
     assert result.exit_code == 0, result.output
     expected = {}
     if execution != "auto":
         expected["execution"] = execution
-    chosen_solver = solver or "scipy_jax"
-    assert calls == [("setup", chosen_solver), ("run", chosen_solver, expected)]
+    assert calls == [("setup", solver), ("run", solver, expected)]
 
 
 @pytest.mark.parametrize("backend", ("numpy", "jax"))
