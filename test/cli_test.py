@@ -123,20 +123,21 @@ def test_import_isolation(tmpdir):
 def test_compiled_requires_jax(runner, tmp_path):
     setup = tmp_path / "setup.py"
     setup.write_text("")
-    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--compiled"])
+    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--execution", "compiled"])
     assert result.exit_code == 2
-    assert "--compiled requires --backend jax" in result.output
+    assert "--execution compiled requires --backend jax" in result.output
 
 
-def test_cli_rejects_removed_compiled_solver_option(runner, tmp_path):
+@pytest.mark.parametrize("removed_option", ("--compiled", "--compiled-solver"))
+def test_cli_rejects_removed_execution_options(runner, tmp_path, removed_option):
     setup = tmp_path / "setup.py"
     setup.write_text("")
     result = runner.invoke(
-        veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--compiled", "--compiled-solver", "scipy_jax"]
+        veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--execution", "compiled", removed_option]
     )
     assert result.exit_code == 2
     assert "No such option" in result.output
-    assert "--compiled-solver" in result.output
+    assert removed_option in result.output
 
 
 @pytest.mark.parametrize(
@@ -145,7 +146,7 @@ def test_cli_rejects_removed_compiled_solver_option(runner, tmp_path):
         ([], "auto", "best"),
         (["--execution", "eager"], "eager", "scipy"),
         (["--execution", "compiled"], "compiled", "petsc"),
-        (["--compiled"], "compiled", "scipy_jax"),
+        (["--execution", "compiled"], "compiled", "scipy_jax"),
     ],
 )
 def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtime_options, options, execution, solver):
@@ -242,11 +243,3 @@ def test_run_override_accepting_execution_only(runner, tmp_path, monkeypatch, ru
     result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--execution", "compiled"])
     assert result.exit_code == 0, result.output
     assert calls == ["setup", "compiled"]
-
-
-def test_compiled_alias_conflicts_with_eager(runner, tmp_path):
-    setup = tmp_path / "setup.py"
-    setup.write_text("")
-    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--compiled", "--execution", "eager"])
-    assert result.exit_code == 2
-    assert "conflicts" in result.output

@@ -46,14 +46,9 @@ def run(setup_file, *args, **kwargs):
     from veros import runtime_settings, VerosSetup, __version__ as veros_version
 
     kwargs["override"] = dict(kwargs["override"])
-    compiled = kwargs.pop("compiled", False)
     execution = kwargs.pop("execution", "auto")
-    if compiled:
-        if execution == "eager":
-            raise click.UsageError("--compiled conflicts with --execution eager")
-        execution = "compiled"
     if execution == "compiled" and kwargs["backend"] != "jax":
-        raise click.UsageError("--compiled requires --backend jax")
+        raise click.UsageError("--execution compiled requires --backend jax")
 
     runtime_setting_kwargs = (
         "backend",
@@ -150,7 +145,6 @@ def run(setup_file, *args, **kwargs):
 )
 @click.option("--force-overwrite", is_flag=True, help="Silently overwrite existing outputs")
 @click.option("--diskless-mode", is_flag=True, help="Supress all output to disk")
-@click.option("--compiled", is_flag=True, help="Compile numerical steps and diagnostics together (JAX only)")
 @click.option(
     "--execution",
     type=click.Choice(["auto", "compiled", "eager"]),
