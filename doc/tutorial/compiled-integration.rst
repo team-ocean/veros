@@ -24,12 +24,6 @@ From the command line::
 
     veros run acc_basic.py --backend jax
     veros run acc_basic.py --backend jax --execution compiled
-    veros run acc_basic.py --backend jax --execution eager
-
-``--compiled`` is an alias for ``--execution compiled``. A compiled run can
-select ``--compiled-solver scipy_jax`` or ``--compiled-solver best``. An explicit
-solver override must be honored by compiled execution. An automatic fallback
-raises if ordinary execution would use a different solver.
 
 The first timestep's reported duration includes compilation. Subsequent timers
 measure synchronized numerical steps, input preparation, diagnostics, and I/O.
@@ -137,37 +131,21 @@ Call ``check_status`` on the host to report a failed trajectory.
 Restart continuation
 --------------------
 
-Restart files preserve iteration counts, time indices, and diagnostic windows.
-Legacy files without an iteration count recover it from ``time / dt_tracer``
-when that ratio is integral. Changing restart paths, the identifier, or
-description does not require repreparation.
+Resume with the same setup and point it to your restart file. Give the
+resumed run a new identifier to write its own diagnostic files::
 
-Save runtime coefficients or the inputs to their schedule with your run
-configuration. For example, set the fitted ``kappaH_0`` as a setup override::
+    veros run acc_basic.py --backend jax \
+        -s restart_input_filename acc_basic_0024.restart.h5 \
+        -s identifier acc_continued
 
-    import json
-    from pathlib import Path
+Veros reads the model state from the restart and obtains settings from the
+setup. Repeat any settings you overrode for the original run. For example,
+to use a fitted constant tracer diffusivity in ACC basic, supply
+``-s enable_tke false -s kappaH_0 3e-5`` when starting and resuming.
 
-    config_path = Path("acc_calibrated.json")
-    config = {**settings, "identifier": "acc_calibrated", "kappaH_0": float(fitted_kappaH)}
-    config_path.write_text(json.dumps(config))
-    calibrated = ACCBasicSetup(override=config)
-    calibrated.setup()
-    calibrated.run_compiled(n_steps=24)
-
-When resuming, load that configuration and supply the restart file. Give the
-resumed run its own identifier so it writes to new diagnostic files::
-
-    config = json.loads(config_path.read_text())
-    resumed = ACCBasicSetup(
-        override={
-            **config,
-            "identifier": "acc_calibrated_continued",
-            "restart_input_filename": "acc_calibrated_0024.restart.h5",
-        }
-    )
-    resumed.setup()
-    resumed.run_compiled(n_steps=24)
+For a prescribed schedule, continue supplying ``parameters=`` to the prepared
+integrator. The restored model time lets you pick up the schedule where the
+run left off.
 
 Custom hooks and diagnostics
 ----------------------------
