@@ -1,68 +1,15 @@
-Compiled integration and differentiation
-========================================
+Differentiating a simulation
+============================
 
-The JAX backend can compile a numerical timestep, including forcing, physics,
-and diagnostic sampling and finalization. Setup and file output run on the host.
-The pure API supports CPU and GPU execution with JAX or PETSc pressure solvers,
-including distributed execution through MPI.
+Use JAX to compute how a trajectory objective responds to initial conditions,
+forcing, or physical coefficients. Start with ``prepared`` and ``initial`` from
+:ref:`prepared-integration`.
 
-Running a simulation
---------------------
+Initial state and forcing
+-------------------------
 
-``simulation.run()`` selects compiled execution for supported JAX configurations
-and reports the selected path. NumPy, explicit SciPy solver selection, unmarked
-numerical hooks, and setups overriding ``step()`` use ordinary execution.
-``run(execution="compiled")`` requires compilation and raises when the model is
-unsupported. ``run(execution="eager")`` selects ordinary execution explicitly.
-
-To run a fixed number of timesteps with diagnostics, restarts, and progress,
-call ``simulation.run_compiled(n_steps=24)`` after setup. Without ``n_steps``,
-the driver uses ``settings.runlen``, rounded up to a whole timestep. Results are
-installed into ``simulation.state`` after each step. Numerical failures raise
-on the host, and the driver writes a final restart when execution stops.
-
-The corresponding command line options are::
-
-    veros run acc_basic.py --backend jax
-    veros run acc_basic.py --backend jax --execution compiled
-    veros run acc_basic.py --backend jax --execution eager
-
-``--compiled`` is an alias for ``--execution compiled``. A compiled run can
-select ``--compiled-solver scipy_jax``, ``--compiled-solver petsc``, or
-``--compiled-solver best``. An explicit
-solver override must be honored by compiled execution. An automatic fallback
-raises if ordinary execution would use a different solver.
-
-The first timestep's reported duration includes compilation. Subsequent timers
-measure synchronized numerical steps, input preparation, diagnostics, and I/O.
-Use ordinary execution for timings of individual numerical routines.
-
-A pure numerical API
---------------------
-
-Initialize a model and prepare its integrator::
-
-    from veros import runtime_settings
-    runtime_settings.backend = "jax"
-
-    from veros.setups.acc_basic import ACCBasicSetup
-    simulation = ACCBasicSetup(
-        override=dict(nx=16, ny=16, nz=15, dt_mom=600, dt_tracer=600)
-    )
-    simulation.setup()
-    prepared = simulation.prepare_integrator(record_diagnostics=("averages",))
-    initial = prepared.pack(simulation.state)
-    final, records = prepared.advance(initial, n_steps=24)
-    prepared.check_status(final)
-
-``IntegrationState`` carries model variables, diagnostic accumulators, and the
-first numerical failure. ``step(carry)`` returns one timestep and event records.
-``advance`` composes the same compiled timestep in a Python loop. Its records
-have a leading timestep axis and a ``valid`` mask for diagnostic output events.
-``final_only=True`` returns only the last timestep's records. Failed trajectories
-freeze after their first failure.
-
-Differentiate an objective through the continuation state::
+In the ACC basic setup, scale the restoring target ``t_star`` and
+differentiate the final temperature sum::
 
     import jax
 
@@ -75,159 +22,56 @@ Differentiate an objective through the continuation state::
 
     sensitivity = jax.grad(objective)(1.0)
 
-``t_star`` is the restoring target used by the ACC basic setup. Other setups have
-their own forcing variables. Integer indices, grid topology, fixed settings,
-diagnostic schedules, and hooks are captured at preparation. Reprepare after
-changing them. Floating step-time settings can be overridden as described below.
-For the same shapes and dtypes, changing model arrays reuses the compiled step.
-``checkpoint=True`` recomputes step intermediates during reverse differentiation.
+You can also differentiate with respect to forcing arrays supplied through
+``step_inputs``. Build the arrays inside the objective to connect them to
+their inputs.
 
-Numerical hooks and plugin entrypoints must declare
-``@veros_routine(supports_compilation=True)``. This promises JAX operations
-without host side effects during a timestep. Diagnostics used inside pure
-numerical execution must provide sampling and ``finalize`` methods. All built-in
-diagnostics support this contract.
-Configure output variables before setup and frequencies before preparation.
+Physical coefficients
+---------------------
 
-Packing, installation, and output are host operations. Call
-``prepared.install(final)`` to update the model state and
-``prepared.write_records(records)`` to write concrete diagnostic output. Numerical
-integration and differentiation do not install results or write files.
+Use the TKE-disabled setup from :ref:`runtime-physical-parameters` to
+differentiate with respect to the background tracer diffusivity::
 
-Host diagnostic observers
--------------------------
-
-Legacy diagnostics can declare ``observes_model = True`` to run their existing
-``diagnose`` and ``output`` methods on the host during compiled execution. They
-may update their own accumulators and write output, but must preserve model
-variables and settings. Sampling schedules and rotating time indices match
-ordinary execution. Diagnostic values used in differentiated objectives require
-pure sampling and ``finalize`` methods with ``supports_compilation = True``.
-
-A subclass overriding a compiled diagnostic's ``output()`` must declare its own
-``supports_compilation = True`` contract and provide equivalent behavior through
-``finalize`` and ``write_finalized``. Otherwise automatic selection uses ordinary
-execution to preserve the overridden method.
-
-Explicit forcing inputs
------------------------
-
-``prepared.step`` accepts a ``step_inputs`` mapping of forcing names to arrays.
-``prepared.advance`` accepts a sequence containing one mapping per timestep::
-
+    import jax
     import jax.numpy as jnp
 
-    forcing = jnp.full_like(initial.variables.forc_temp_surface, 0.01)
-    final, records = prepared.advance(
-        initial,
-        n_steps=2,
-        step_inputs=[{"forc_temp_surface": forcing}] * 2,
-    )
-
-Inputs replace forcing values after the setup's native forcing hook. Each array
-must match the prepared variable's full shape, including horizontal halos, and
-is converted to its dtype. Accepted names are ``surface_taux``, ``surface_tauy``,
-``forc_temp_surface``, ``forc_salt_surface``, ``forc_tke_surface``,
-``forc_iw_surface``, ``forc_iw_bottom``, ``temp_source``, and ``salt_source``.
-The corresponding variable must be active in the configured model. Forcing
-arrays can depend on differentiable inputs inside an objective.
-
-``simulation.run_compiled(step_inputs=...)`` also accepts an iterator. Its
-provider runs on the host before each timestep and must yield exactly one
-mapping per timestep. Prepare forcing values outside numerical hooks when they
-require file reads or other host operations.
-
-Restart continuation
---------------------
-
-Restart files preserve iteration counts, time indices, and diagnostic windows.
-Legacy files without an iteration count recover it from ``time / dt_tracer``
-when that ratio is integral. Restart reads and writes are host operations and
-do not reconnect derivatives to the computation that produced the file.
-Changing restart paths, the identifier, or description does not require
-repreparation.
-
-Dynamic physical parameters
----------------------------
-
-Pass scalar floating setting overrides to a pure timestep or trajectory::
-
-    import jax.numpy as jnp
-
-    def loss(parameters):
-        final, _ = prepared.advance(
-            initial, n_steps=24, parameters=parameters, final_only=True
+    def loss(diffusivity):
+        final, _ = mixing_integrator.advance(
+            mixing_initial,
+            n_steps=24,
+            parameters={"kappaH_0": diffusivity},
+            final_only=True,
         )
         vs = final.variables
         return jnp.sum(vs.temp[2:-2, 2:-2, :, vs.tau] ** 2)
 
-    parameters = {"c_k": jnp.array(0.1), "c_eps": jnp.array(0.7)}
-    sensitivity = jax.grad(loss)(parameters)
+    sensitivity = jax.grad(loss)(mixing_simulation.state.settings.kappaH_0)
 
-Kernels and hooks read overrides through ``state.settings``. Host settings and
-the continuation state retain their original values. Pass overrides to each
-continuation call. The same names, shapes, and normalized dtype reuse the
-compiled step. Changing the names creates a new signature. A setting unused by
-the enabled physics has zero sensitivity.
+Every step in the example uses the same diffusivity. To differentiate
+parameters of a time-varying schedule, call ``step`` inside the objective
+and compute each coefficient with JAX operations.
 
-Overrides reject nonfloating settings, nonscalar values, and settings that
-define frozen grid data, reference constants, or schedules: ``pi``, ``radius``,
-``degtom``, ``omega``, ``x_origin``, ``y_origin``, ``rho_0``, ``grav``,
-``dt_mom``, ``dt_tracer``, ``runlen``, and ``restart_frequency``. Setup and
-plugin authors must list additional settings used to prepare cached data in
-``prepare_integrator(fixed_parameters=(...))``. Overrides do not rerun setup
-or rebuild a fixed pressure operator.
+Diagnostic objectives and memory
+--------------------------------
 
-Register restart-persistent scalar controls at construction when they should
-travel with the model state::
+Objectives based on diagnostic records should use the records' ``valid``
+masks and diagnostics that provide compiled sampling and finalization.
+For reverse-mode differentiation, prepare with ``checkpoint=True`` to
+recompute timestep intermediates and reduce stored data.
 
-    simulation = ACCBasicSetup(
-        control_parameters=("kappaH_0", "kappaM_0", "K_iso_0", "K_gm_0")
-    )
-
-These create variables named ``control_kappaH_0`` and so on, initialized from
-the corresponding settings. Replace those leaves with ``replace_variables``
-to differentiate the parameterization. Constant diffusivity controls are used
-when their prognostic TKE/EKE parameterization is disabled. A setting with an
-existing ``control_*`` variable cannot also receive a setting override.
+Restart files support forward continuation. A trajectory read from a
+restart starts a new computation for automatic differentiation.
 
 
-MPI execution
--------------
+Differentiating MPI runs
+------------------------
 
-Compiled MPI execution uses the AD rules in mpi4jax. Until those rules are
-released, install the pinned mpi4jax revision from a Veros checkout::
-
-    python -m pip install -e '.[jax]' 'mpi4py>=4.1' 'setuptools>=82.0.1' wheel nanobind
-    python -m pip install --no-build-isolation -r requirements_mpi_ad.txt
-
-All ranks must use the same timestep count and integration options. Compiled
-hooks must support local execution; root-only gather and scatter are host
-operations and are rejected during numerical tracing.
-
-Run a model on a 2 by 2 process grid with::
-
-    mpiexec -n 4 veros run acc_basic.py --backend jax --device cpu \
-        --num-proc 2 2 --compiled --compiled-solver petsc
-
-``linear_solver="best"`` selects PETSc for distributed compiled integration
-when available and otherwise uses replicated JAX solves. Select either solver
-explicitly through ``prepare_integrator(linear_solver=...)`` or
-``run_compiled(linear_solver=...)``. The replicated JAX solver stores the global
-pressure operator and solves the global system on every rank.
-
-PETSc callbacks share an ordering token with numerical MPI transfers on
-communicators prepared separately from host operations. mpi4jax supplies the
-forward and reverse rules for halo exchanges and collectives. PETSc derivatives solve
-the fixed operator and its separately prepared transpose, including
-right-hand-side and boundary-value sensitivities. Numerical right-hand sides
-are normalized globally; failed solves set the integration failure status.
-PETSc callbacks require ``MPI_THREAD_MULTIPLE`` and use CPU vectors. GPU models
-transfer their local pressure arrays to the host for these solves.
+Halo exchanges and collectives support forward and reverse differentiation.
+PETSc derivatives use the fixed pressure operator and its separately prepared
+transpose.
 
 Global diagnostic values are replicated across ranks. Seed a replicated scalar
-objective once, for example by differentiating ``loss / runtime_state.proc_num``
-on each rank. Sum the resulting local sensitivities to obtain the gradient
-for a shared parameter. Identical forward tangents on every rank already
-produce the shared directional derivative. Parallel file output requires
-MPI-enabled HDF5, as in ordinary execution.
+objective once by differentiating ``loss / runtime_state.proc_num`` on each
+rank. Sum the local sensitivities to obtain the gradient for a shared
+parameter. Identical forward tangents on each rank give the shared
+directional derivative directly.

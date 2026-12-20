@@ -44,8 +44,8 @@ def simulation(**overrides):
             dt_tracer=600,
             enable_neutral_diffusion=False,
             enable_skew_diffusion=False,
-            **overrides,
         )
+        | overrides
     )
     sim.setup()
     return sim
@@ -163,7 +163,6 @@ def test_trajectory_derivatives_and_compilation_reuse(checkpoint):
         minus = jax.tree.map(lambda a, b: a - epsilon * b, point, direction)
         difference = (evaluate(plus) - evaluate(minus)) / (2 * epsilon)
         np.testing.assert_allclose(difference, expected, rtol=2e-4, atol=2e-5)
-    assert not any(name.startswith("control_") for name in initial.variables.fields())
     assert sim.state.settings.c_k == 0.1
     assert not any(isinstance(leaf, jax.core.Tracer) for leaf in vars(prepared._template.settings).values())
 
@@ -292,7 +291,7 @@ def test_eke_and_idemix_parameter_derivatives():
     prepared.check_status(prepared.advance(initial, n_steps=3, parameters=point, final_only=True)[0])
 
 
-def test_parameter_validation_and_legacy_control_conflict():
+def test_parameter_validation():
     import jax
     import jax.numpy as jnp
 
@@ -317,12 +316,28 @@ def test_parameter_validation_and_legacy_control_conflict():
             jax.jit(lambda value: prepared.advance(initial, n_steps=0, parameters={name: value}))(jnp.array(1.0))
     with pytest.raises(ValueError, match="Unknown fixed"):
         sim.prepare_integrator(fixed_parameters=("missing",))
-    from veros.setups.acc_basic import ACCBasicSetup
 
-    legacy = ACCBasicSetup(
-        override=dict(nx=8, ny=8, dt_mom=600, dt_tracer=600, enable_tke=False), control_parameters=("kappaH_0",)
-    )
-    legacy.setup()
-    prepared = legacy.prepare_integrator(record_diagnostics=())
-    with pytest.raises(ValueError, match="variable control"):
-        prepared.advance(prepared.pack(legacy.state), n_steps=0, parameters={"kappaH_0": 1e-4})
+
+def test_isoneutral_stability_uses_runtime_parameters():
+    import jax
+
+    sim = simulation(enable_neutral_diffusion=True)
+    prepared = sim.prepare_integrator(record_diagnostics=())
+    initial = prepared.pack(sim.state)
+
+    @jax.jit
+    def step(carry, diffusivity, slope_cutoff):
+        return prepared.step(carry, parameters={"K_iso_0": diffusivity, "iso_slopec": slope_cutoff})[0]
+
+    diffusivity = sim.state.settings.K_iso_0
+    slope_cutoff = sim.state.settings.iso_slopec
+    first = step(initial, diffusivity, slope_cutoff)
+    prepared.check_status(first)
+    assert first.variables.itt == initial.variables.itt + 1
+
+    for coefficients in ((1e10, slope_cutoff), (diffusivity, 1e10)):
+        failed = step(first, *coefficients)
+        with pytest.raises(RuntimeError, match="isoneutral slope exceeds the stability limit at iteration 2"):
+            prepared.check_status(failed)
+        assert_tree_close(failed.variables, first.variables)
+        assert_tree_close(step(failed, diffusivity, slope_cutoff), failed)
