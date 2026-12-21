@@ -42,10 +42,10 @@ Use ordinary execution for timings of individual numerical routines.
 Run across MPI ranks
 --------------------
 
-Install the MPI dependencies from a Veros checkout::
+Compiled MPI runs require mpi4jax 1.0.0 or later. Install the MPI dependencies
+from a Veros checkout::
 
-    python -m pip install -e '.[jax]' 'mpi4py>=4.1' 'setuptools>=82.0.1' wheel nanobind
-    python -m pip install --no-build-isolation -r requirements_mpi_ad.txt
+    python -m pip install -e '.[jax-mpi]'
 
 Run a model on a 2 by 2 process grid::
 
