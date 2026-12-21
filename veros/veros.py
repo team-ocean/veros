@@ -337,6 +337,7 @@ class VerosSetup(metaclass=abc.ABCMeta):
         record_diagnostics=None,
         checkpoint=False,
         linear_solver=None,
+        fixed_parameters=(),
     ):
         """Prepare a pure compiled timestep for this initialized model."""
         from veros.integration import PreparedIntegrator
@@ -346,6 +347,7 @@ class VerosSetup(metaclass=abc.ABCMeta):
             record_diagnostics=record_diagnostics,
             checkpoint=checkpoint,
             linear_solver=linear_solver,
+            fixed_parameters=fixed_parameters,
         )
 
     def run_compiled(
