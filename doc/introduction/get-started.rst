@@ -147,6 +147,9 @@ After adapting your setup script, you are ready to run your first simulation. Ju
 
    The Veros command line interface accepts a large number of options to configure your run; see :doc:`/reference/cli`.
 
+   See :doc:`/tutorial/compiled-integration` to run a JAX setup with compiled
+   timesteps, prescribe inputs during a run, or advance the model from Python.
+
 .. note::
 
    You are not required to use the command line, and you are welcome to include your simulation class into other Python files and call it dynamically or interactively (e.g. in an IPython session). All you need to do is to call the ``setup()`` and ``run()`` methods of your :class:`veros.VerosSetup` object.
