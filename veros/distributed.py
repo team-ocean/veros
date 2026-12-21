@@ -21,6 +21,8 @@ def _prepare_numerical_communicator(comm):
 
 
 def numerical_communicator(comm):
+    from mpi4py import MPI
+
     try:
         return _numerical_communicators[MPI._handleof(comm)]
     except KeyError:
