@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+import tempfile
 import gc
 import ctypes
 from copy import copy
@@ -17,6 +18,7 @@ import numpy as np  # noqa: E402
 from mpi4py import MPI  # noqa: E402
 
 from veros import runtime_settings as rs, runtime_state as rst, veros_routine  # noqa: E402
+from veros.checkpointing import CheckpointedIntegrator, PeriodicDiskSchedule  # noqa: E402
 from veros.distributed import exchange_overlap, global_sum, global_max, global_min  # noqa: E402
 from veros.routines import tracing_context  # noqa: E402
 
@@ -102,11 +104,18 @@ if rst.proc_num == 1:
         )
 
 
+def record_loss(records):
+    record = records["averages"]
+    temperature = record.values["temp"][:, 2:-2, 2:-2]
+    per_step = jnp.sum(temperature**2, axis=(1, 2, 3))
+    with tracing_context():
+        return global_sum(jnp.sum(jnp.where(record.valid, per_step, 0)))
+
+
 def loss(controls):
     carry = p.replace_variables(c, t_star=controls["forcing"] * c.variables.t_star)
     _, records = p.advance(carry, n_steps=3, parameters={"kappaH_0": controls["mixing"] * sim.state.settings.kappaH_0})
-    with tracing_context():
-        return global_sum(jnp.sum(records["averages"].values["temp"][-1, 2:-2, 2:-2] ** 2))
+    return record_loss(records)
 
 
 point = jnp.array(1.0)
@@ -130,20 +139,10 @@ shared_gradients = {
 shared_gradient = shared_gradients["forcing"]
 assert abs(shared_gradients["mixing"]) > 1e-8
 phase("Checkpointed ocean replay")
-from veros.checkpointing import CheckpointedIntegrator, PeriodicDiskSchedule  # noqa: E402
-import tempfile  # noqa: E402
-
-
-def replay_record_loss(records):
-    record = records["averages"]
-    with tracing_context():
-        return global_sum(jnp.sum(jnp.where(record.valid[-1], record.values["temp"][-1, 2:-2, 2:-2] ** 2, 0)))
-
-
 jax.clear_caches()
 gc.collect()
 with tempfile.TemporaryDirectory(prefix="veros-ocean-replay-") as directory:
-    driver = CheckpointedIntegrator(p, record_objective=replay_record_loss)
+    driver = CheckpointedIntegrator(p, record_objective=record_loss)
     result = driver.value_and_grad(
         c,
         n_steps=3,
