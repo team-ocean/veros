@@ -83,6 +83,6 @@ Note that the versions of PETSc and ``petsc4py`` have to match.
 Using JAX + MPI
 ---------------
 
-To use JAX together with MPI, you need to install ``mpi4jax`` after installing ``mpi4py``::
+Install Veros with the ``jax-mpi`` extra to use JAX with MPI::
 
-   $ pip install mpi4jax
+   $ pip install 'veros[jax-mpi]'

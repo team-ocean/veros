@@ -56,8 +56,47 @@ Diagnostic objectives and memory
 
 Objectives based on diagnostic records should use the records' ``valid``
 masks and diagnostics that provide compiled sampling and finalization.
-For reverse-mode differentiation, prepare with ``checkpoint=True`` to
-recompute timestep intermediates and reduce stored data.
+For reverse-mode differentiation on a single rank, prepare with
+``checkpoint=True`` to recompute timestep intermediates and reduce stored data.
 
 Restart files support forward continuation. A trajectory read from a
 restart starts a new computation for automatic differentiation.
+
+
+Differentiating MPI runs
+------------------------
+
+With a compiled MPI integrator, JAX differentiates through halo exchanges,
+global sums, and the ``scipy_jax`` pressure solve. Prepare the integrator with
+the default ``checkpoint=False`` for MPI runs.
+
+For example, to find how the global final temperature responds to the same
+forcing scale on every rank, sum the local contributions without the horizontal
+halo cells. Run the same code on every rank::
+
+    import jax
+    from mpi4py import MPI
+    from veros import runtime_settings, runtime_state
+    from veros.distributed import global_sum
+    from veros.routines import tracing_context
+
+    def loss(scale):
+        carry = prepared.replace_variables(
+            initial, t_star=scale * initial.variables.t_star
+        )
+        final, _ = prepared.advance(carry, n_steps=24)
+        vs = final.variables
+        with tracing_context():
+            return global_sum(vs.temp[2:-2, 2:-2, :, vs.tau].sum())
+
+    local_grad = jax.jit(
+        jax.grad(lambda scale: loss(scale) / runtime_state.proc_num)
+    )(1.0)
+    gradient = runtime_settings.mpi_comm.allreduce(float(local_grad), op=MPI.SUM)
+
+``global_sum`` returns the same loss on each rank. Differentiating the full
+loss on every rank would count that scalar once per rank and multiply the summed
+gradient by the number of ranks. Dividing by ``runtime_state.proc_num`` gives
+the derivative of one copy of the loss. For a forward-mode directional
+derivative, use the unscaled ``loss`` with the same input tangent on every
+rank. Each rank receives the global directional derivative.
