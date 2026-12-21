@@ -17,14 +17,17 @@ from veros import runtime_settings as rs, runtime_state as rst  # noqa: E402
 from veros.integration import IntegrationState  # noqa: E402
 from veros.checkpointing import CheckpointedIntegrator, BinomialSchedule, PeriodicDiskSchedule  # noqa: E402
 from veros.routines import tracing_context  # noqa: E402
-from veros.distributed import exchange_overlap, global_sum, proc_rank_to_index  # noqa: E402
+from veros.distributed import (  # noqa: E402
+    exchange_overlap,
+    global_sum,
+    prepare_compiled_communicators,
+    proc_rank_to_index,
+)
 
 rs.num_proc = {1: (1, 1), 2: (2, 1), 4: (2, 2)}[MPI.COMM_WORLD.size]
 rst.backend_module
 if rst.proc_num > 1:
-    from veros._distributed_jax import prepare_communicator
-
-    prepare_communicator(rs.mpi_comm)
+    prepare_compiled_communicators()
 
 rank_x, rank_y = proc_rank_to_index(rst.proc_rank)
 nx, ny = 8 // rs.num_proc[0], 8 // rs.num_proc[1]
