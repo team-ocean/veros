@@ -10,8 +10,13 @@ _numerical_communicators = {}
 
 def _prepare_numerical_communicator(comm):
     """Prepare a separate communicator for staged MPI operations."""
+    from jax._src import effects
+    from mpi4jax._src.utils import OrderedMPIEffect
     from mpi4py import MPI
 
+    # These numerical transfers can be replayed during checkpoint recomputation.
+    # All ranks use the same schedule and a communicator separate from host I/O.
+    effects.remat_allowed_effects.add_type(OrderedMPIEffect)
     # Staged operations and host MPI calls can run in different orders on
     # different ranks. Separate communicators keep their messages apart.
     key = MPI._handleof(comm)

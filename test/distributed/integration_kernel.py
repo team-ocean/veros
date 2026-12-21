@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+import tempfile
 import gc
 import ctypes
 from copy import copy
@@ -17,10 +18,12 @@ import numpy as np  # noqa: E402
 from mpi4py import MPI  # noqa: E402
 
 from veros import runtime_settings as rs, runtime_state as rst, veros_routine  # noqa: E402
+from veros.checkpointing import CheckpointedIntegrator, PeriodicDiskSchedule  # noqa: E402
 from veros.distributed import exchange_overlap, global_sum, global_max, global_min  # noqa: E402
 from veros.routines import tracing_context  # noqa: E402
 
 rs.num_proc = {1: (1, 1), 2: (2, 1), 4: (2, 2)}[MPI.COMM_WORLD.size]
+implementation = sys.argv[2] if len(sys.argv) > 2 else rs.linear_solver
 
 from veros.setups.acc_basic import ACCBasicSetup  # noqa: E402
 
@@ -75,8 +78,17 @@ sim = Simulation(
     )
 )
 sim.setup()
-p = sim.prepare_integrator(record_diagnostics=("averages",))
+p = sim.prepare_integrator(record_diagnostics=("averages",), checkpoint=True, linear_solver=implementation)
 c = p.pack(sim.state)
+if implementation == "petsc":
+    from veros.core.external.solvers.petsc_jax_ import CompiledPETScSolver
+
+    assert isinstance(p._template._linear_solver, CompiledPETScSolver)
+    if rst.proc_num > 1:
+        from veros.distributed import numerical_communicator
+
+        # PETSc callbacks and mpi4jax transfers share this ordered communicator.
+        assert p._template._linear_solver._callback_comm == numerical_communicator(rs.mpi_comm)
 phase("Forward trajectory")
 advance = compile_serially(lambda carry: p.advance(carry, n_steps=3), c)
 final, records = advance(c)
@@ -92,11 +104,18 @@ if rst.proc_num == 1:
         )
 
 
+def record_loss(records):
+    record = records["averages"]
+    temperature = record.values["temp"][:, 2:-2, 2:-2]
+    per_step = jnp.sum(temperature**2, axis=(1, 2, 3))
+    with tracing_context():
+        return global_sum(jnp.sum(jnp.where(record.valid, per_step, 0)))
+
+
 def loss(controls):
     carry = p.replace_variables(c, t_star=controls["forcing"] * c.variables.t_star)
     _, records = p.advance(carry, n_steps=3, parameters={"kappaH_0": controls["mixing"] * sim.state.settings.kappaH_0})
-    with tracing_context():
-        return global_sum(jnp.sum(records["averages"].values["temp"][-1, 2:-2, 2:-2] ** 2))
+    return record_loss(records)
 
 
 point = jnp.array(1.0)
@@ -119,6 +138,33 @@ shared_gradients = {
 }
 shared_gradient = shared_gradients["forcing"]
 assert abs(shared_gradients["mixing"]) > 1e-8
+phase("Checkpointed ocean replay")
+jax.clear_caches()
+gc.collect()
+with tempfile.TemporaryDirectory(prefix="veros-ocean-replay-") as directory:
+    driver = CheckpointedIntegrator(p, record_objective=record_loss)
+    result = driver.value_and_grad(
+        c,
+        n_steps=3,
+        parameters={"kappaH_0": sim.state.settings.kappaH_0},
+        schedule=PeriodicDiskSchedule(3, disk_interval=2, ram_checkpoints=1),
+        directory=directory,
+    )
+    sensitivity = rs.mpi_comm.allreduce(
+        float(jnp.sum(result.gradient.variables.t_star * c.variables.t_star)), op=MPI.SUM
+    )
+    np.testing.assert_allclose(result.value, value, rtol=1e-8, atol=1e-6)
+    np.testing.assert_allclose(sensitivity, shared_gradients["forcing"], rtol=2e-5, atol=1e-5)
+    np.testing.assert_allclose(
+        result.parameter_gradient["kappaH_0"] * sim.state.settings.kappaH_0,
+        shared_gradients["mixing"],
+        rtol=2e-5,
+        atol=1e-5,
+    )
+    del driver, result
+jax.clear_caches()
+gc.collect()
+
 phase("Finite differences")
 evaluate = compile_serially(loss, controls)
 plus = evaluate(jax.tree.map(lambda coefficient: coefficient + 0.001, controls))
@@ -133,6 +179,39 @@ for name in controls:
 del evaluate
 np.testing.assert_allclose(sum(shared_gradients.values()), tangent, rtol=1e-7, atol=1e-7)
 np.testing.assert_allclose(sum(shared_gradients.values()), finite_difference, rtol=2e-4, atol=1e-5)
+
+if implementation == "petsc":
+    phase("Distributed PETSc transpose and zero local tangents")
+    solver = p._template._linear_solver
+    shape = (sim.state.settings.nx // rs.num_proc[0], sim.state.settings.ny // rs.num_proc[1])
+    rng = np.random.default_rng(300 + rst.proc_rank)
+    rhs, direction, weight = (jnp.asarray(rng.normal(size=shape)) for _ in range(3))
+    if rst.proc_rank:
+        direction = jnp.zeros_like(direction)
+
+    def solve(value):
+        return solver._compiled_solve(value)[0]
+
+    transformed = compile_serially(lambda a, b: jax.jvp(solve, (a,), (b,)), rhs, direction)
+    _, tangent = transformed(rhs, direction)
+    jax.block_until_ready(tangent)
+    _, pullback = jax.vjp(jax.jit(solve), rhs)
+    cotangent = pullback(weight)[0]
+    jax.block_until_ready(cotangent)
+    lhs = rs.mpi_comm.allreduce(float(jnp.vdot(tangent, weight)), op=MPI.SUM)
+    rhs_dot = rs.mpi_comm.allreduce(float(jnp.vdot(direction, cotangent)), op=MPI.SUM)
+    np.testing.assert_allclose(lhs, rhs_dot, rtol=1e-9, atol=1e-8)
+    zero, converged = jax.jit(solver._compiled_solve)(jnp.zeros_like(rhs))
+    assert bool(converged)
+    np.testing.assert_array_equal(zero, np.zeros(shape))
+    bad_rhs = rhs.at[0, 0].set(jnp.nan) if rst.proc_rank == 0 else rhs
+    invalid, converged = jax.jit(solver._compiled_solve)(bad_rhs)
+    assert not bool(converged) and np.isnan(invalid).all()
+    if rst.proc_num > 1:
+        from veros.core.external.solvers import get_compiled_solver
+
+        selected = get_compiled_solver(sim.state, "best")
+        assert isinstance(selected, CompiledPETScSolver)
 
 # The halo adjoint includes boundaries, all four corners, and independent rank inputs.
 for cyclic in (False, True):
