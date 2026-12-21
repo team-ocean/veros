@@ -56,8 +56,8 @@ Diagnostic objectives and memory
 
 Objectives based on diagnostic records should use the records' ``valid``
 masks and diagnostics that provide compiled sampling and finalization.
-For reverse-mode differentiation, prepare with ``checkpoint=True`` to
-recompute timestep intermediates and reduce stored data.
+For reverse-mode differentiation on a single rank, prepare with
+``checkpoint=True`` to recompute timestep intermediates and reduce stored data.
 
 Restart files support forward continuation. A trajectory read from a
 restart starts a new computation for automatic differentiation.
@@ -67,9 +67,8 @@ Differentiating MPI runs
 ------------------------
 
 With a compiled MPI integrator, JAX differentiates through halo exchanges,
-global sums, and the pressure solve. When you select PETSc, the pressure
-derivative uses the operator prepared at setup and runs a transpose solve in
-reverse mode.
+global sums, and the ``scipy_jax`` pressure solve. Prepare the integrator with
+the default ``checkpoint=False`` for MPI runs.
 
 For example, to find how the global final temperature responds to the same
 forcing scale on every rank, sum the local contributions without the horizontal

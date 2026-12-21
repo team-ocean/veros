@@ -7,8 +7,8 @@ JAX transformations such as ``jax.grad`` to functions that use this timestep.
 You can also drive the timestep with inputs that change during a run, such
 as a prescribed diffusivity schedule. Setup and file output run on the host.
 
-Compiled execution supports CPU, GPU, and distributed MPI runs with JAX or
-PETSc pressure solvers.
+Compiled execution supports CPU, GPU, and distributed MPI runs with the JAX
+pressure solver.
 
 Running a simulation
 --------------------
@@ -52,23 +52,16 @@ Run a model on a 2 by 2 process grid::
     mpiexec -n 4 veros run acc_basic.py --backend jax --device cpu \
         --num-proc 2 2 --compilation timestep
 
-The default linear solver setting, ``best``, selects PETSc for distributed
-compiled runs when available and uses replicated JAX solves otherwise.
-Set ``VEROS_LINEAR_SOLVER=petsc`` to select PETSc explicitly or
-``VEROS_LINEAR_SOLVER=scipy_jax`` to select the JAX solver, which assembles
-and solves the full pressure system on every rank. In Python, set
-``runtime_settings.linear_solver`` before setup.
+Whole-timestep compilation uses ``scipy_jax``, which assembles and solves the
+full pressure system on every rank. This is the solver selected by the default
+``best`` setting for a compiled timestep. To use PETSc with JAX, select
+``VEROS_LINEAR_SOLVER=petsc`` and run with ``--compilation kernel``.
 
 All ranks must use the same timestep count, parameter names, and integration
 options. Custom timestep routines such as ``set_forcing`` and
 ``after_timestep`` receive rank-local model arrays during compiled execution.
 See :ref:`compiled-custom-hooks` for the routine and plugin requirements.
 Parallel file output requires MPI-enabled HDF5.
-
-JAX runs PETSc solves in host callbacks that can call MPI from worker threads.
-Veros raises an error when preparing the compiled PETSc solver if MPI provides
-less than ``MPI_THREAD_MULTIPLE``. PETSc callbacks use CPU vectors, including
-for GPU runs.
 
 .. _prepared-integration:
 
