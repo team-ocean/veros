@@ -49,7 +49,7 @@ def compilation_reasons(simulation, linear_solver=None):
     solver = runtime_settings.linear_solver if linear_solver is None else linear_solver
     if solver not in ("best", "scipy", "petsc", "scipy_jax"):
         raise ValueError("Unrecognized compiled linear_solver")
-    if solver not in ("best", "scipy_jax"):
+    if solver not in ("best", "petsc", "scipy_jax"):
         reasons.append(f"solver {solver!r} requires ordinary execution")
     if simulation.__dict__.get("step", getattr(type(simulation), "step")) is not VerosSetup.step:
         reasons.append("overridden step requires ordinary execution")
@@ -85,9 +85,9 @@ class PreparedIntegrator:
         simulation: An initialized :class:`veros.VerosSetup`.
         record_diagnostics: Names whose output events should be retained. By
             default, retain enabled diagnostics except snapshots.
-        checkpoint: Recompute step intermediates during serial differentiation.
-        linear_solver: Override the compiled solver selection with
-            ``scipy_jax`` or ``best``. Defaults to the runtime selection.
+        checkpoint: Recompute step intermediates during differentiation.
+        linear_solver: Override the compiled solver selection with ``petsc``,
+            ``scipy_jax``, or ``best``. Defaults to the runtime selection.
         fixed_parameters: Additional setting names used to prepare cached data
             by this setup or its plugins. These cannot be overridden at runtime.
     """
@@ -105,8 +105,6 @@ class PreparedIntegrator:
         reasons = compilation_reasons(simulation, linear_solver)
         if reasons:
             raise CompiledCompatibilityError("; ".join(reasons))
-        if checkpoint and runtime_state.proc_num > 1:
-            raise CompiledCompatibilityError("Timestep checkpointing is only supported for serial runs")
         import jax
         from veros.core.external.solvers import get_compiled_solver
 

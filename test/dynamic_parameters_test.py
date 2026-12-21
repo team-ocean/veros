@@ -342,6 +342,7 @@ def test_isoneutral_stability_uses_runtime_parameters():
         assert_tree_close(failed.variables, first.variables)
         assert_tree_close(step(failed, diffusivity, slope_cutoff), failed)
 
+
 @pytest.mark.parametrize("steps", (0, 7))
 def test_checkpointed_parameter_and_initial_gradients(tmp_path, steps):
     import jax
