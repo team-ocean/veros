@@ -1,18 +1,27 @@
 Running compiled simulations
 ============================
 
-The JAX backend can compile timesteps for CPU, GPU, and distributed MPI
-runs using JAX or PETSc pressure solvers. You can run a setup with progress and file output, or
-drive the timestep from Python with inputs that change during a run.
+A compiled timestep groups forcing, physics, state updates, and supported
+diagnostic calculations into one JAX program. From Python, you can apply
+JAX transformations such as ``jax.grad`` to functions that use this timestep.
+You can also drive the timestep with inputs that change during a run, such
+as a prescribed diffusivity schedule. Setup and file output run on the host.
+
+Compiled execution supports CPU, GPU, and distributed MPI runs with JAX or
+PETSc pressure solvers.
 
 Running a simulation
 --------------------
 
-``simulation.run()`` selects compiled execution for supported JAX configurations
-and reports the selected path. NumPy, explicit SciPy solver selection, unmarked
-numerical hooks, and setups overriding ``step()`` use ordinary execution.
-``run(execution="compiled")`` requires compilation and raises when the model is
-unsupported. ``run(execution="eager")`` selects ordinary execution explicitly.
+Choose an execution mode with ``--execution`` on the command line or
+``execution=`` in ``simulation.run()``. Veros reports the mode it uses.
+
+* ``auto`` (the default) uses compiled timesteps for compatible JAX setups
+  and falls back to ordinary execution otherwise.
+* ``compiled`` requires whole-timestep compilation and raises an error if the
+  setup is incompatible.
+* ``eager`` selects ordinary execution. Python orchestrates each timestep, and
+  the JAX backend can still compile individual kernels.
 
 To run a fixed number of timesteps with diagnostics, restarts, and progress,
 call ``simulation.run_compiled(n_steps=24)`` after setup. Without ``n_steps``,
@@ -20,9 +29,8 @@ the driver uses ``settings.runlen``, rounded up to a whole timestep. Results are
 installed into ``simulation.state`` after each step. Numerical failures raise
 on the host, and the driver writes a final restart when execution stops.
 
-From the command line::
+To require compiled execution from the command line::
 
-    veros run acc_basic.py --backend jax
     veros run acc_basic.py --backend jax --execution compiled
 
 The first timestep's reported duration includes compilation. Subsequent timers
@@ -153,24 +161,45 @@ With neutral diffusion enabled, overrides of ``K_iso_0`` or ``iso_slopec``
 are checked against the isoneutral stability criterion before stepping.
 Call ``check_status`` on the host to report a failed trajectory.
 
+When resuming a prescribed schedule, continue supplying ``parameters=`` to the
+prepared integrator. A schedule based on model time picks up from the clock
+restored from the restart file.
+
 Restart continuation
 --------------------
 
-Resume with the same setup and point it to your restart file. Give the
-resumed run a new identifier to write its own diagnostic files::
+Use the same setup and point it to the restart file. The file restores the
+model state and clock. The setup supplies the run settings, so repeat any
+explicit overrides you used for the original run. When writing to the same
+directory, give the resumed run a new identifier for its diagnostic files.
 
-    veros run acc_basic.py --backend jax \
+Command line
+++++++++++++
+
+.. code-block:: bash
+
+    veros run acc_basic.py --backend jax --execution compiled \
         -s restart_input_filename acc_basic_0024.restart.h5 \
         -s identifier acc_continued
 
-Veros reads the model state from the restart and obtains settings from the
-setup. Repeat any settings you overrode for the original run. For example,
-to use a fitted constant tracer diffusivity in ACC basic, supply
-``-s enable_tke false -s kappaH_0 3e-5`` when starting and resuming.
+Python
+++++++
 
-For a prescribed schedule, continue supplying ``parameters=`` to the prepared
-integrator. The restored model time lets you pick up the schedule where the
-run left off.
+In a new Python session, select the backend before importing the setup.
+
+.. code-block:: python
+
+    from veros import runtime_settings
+
+    runtime_settings.backend = "jax"
+
+    from veros.setups.acc_basic import ACCBasicSetup
+
+    resumed = ACCBasicSetup(
+        override=dict(restart_input_filename="acc_basic_0024.restart.h5", identifier="acc_continued")
+    )
+    resumed.setup()
+    resumed.run(execution="compiled")
 
 Custom hooks and diagnostics
 ----------------------------
