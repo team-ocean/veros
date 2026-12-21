@@ -33,13 +33,8 @@ class VerosSetup(metaclass=abc.ABCMeta):
 
     __veros_plugins__ = tuple()
 
-    def __init__(self, override=None, *, control_parameters=()):
+    def __init__(self, override=None):
         self.override_settings = override or {}
-        self.control_parameters = tuple(control_parameters)
-        supported_controls = {"kappaH_0", "kappaM_0", "K_iso_0", "K_gm_0"}
-        unsupported_controls = set(self.control_parameters) - supported_controls
-        if unsupported_controls:
-            raise ValueError(f"Unsupported control parameters: {sorted(unsupported_controls)}")
 
         # this should be the first time the core routines are imported
         import veros.core  # noqa: F401
@@ -206,13 +201,6 @@ class VerosSetup(metaclass=abc.ABCMeta):
 
             settings.check_setting_conflicts(self.state.settings)
             distributed.validate_decomposition(self.state.dimensions)
-
-            from veros.variables import Variable
-
-            for name in self.control_parameters:
-                self.state.var_meta[f"control_{name}"] = Variable(
-                    name, None, time_dependent=False, write_to_restart=True, initial=getattr(self.state.settings, name)
-                )
 
             self.state.initialize_variables()
 
@@ -383,20 +371,26 @@ class VerosSetup(metaclass=abc.ABCMeta):
             step_inputs=step_inputs,
         )
 
-    def run(self, show_progress_bar=None, *, execution="auto", linear_solver=None):
-        """Select compiled or ordinary execution for the initialized model.
+    def run(self, show_progress_bar=None, *, compilation="auto", linear_solver=None):
+        """Select the compilation level for the initialized model.
 
-        ``auto`` reports an ordinary fallback for unsupported configurations.
-        ``compiled`` requires compilation, and ``eager`` uses ordinary execution.
+        ``auto`` uses compiled timesteps when supported.
+        With the JAX backend, ``kernel`` compiles individual kernels and
+        ``timestep`` requires whole-timestep compilation.
         """
         from veros.integration import PreparedIntegrator, CompiledCompatibilityError, compilation_reasons, run_compiled
 
         self._ensure_setup_done()
-        if execution not in ("auto", "compiled", "eager"):
-            raise ValueError("execution must be 'auto', 'compiled', or 'eager'")
-        reasons = compilation_reasons(self, linear_solver)
+        if compilation not in ("auto", "kernel", "timestep"):
+            raise ValueError("compilation must be 'auto', 'kernel', or 'timestep'")
+        if compilation == "kernel":
+            if rs.backend != "jax":
+                raise CompiledCompatibilityError("kernel compilation requires the JAX backend")
+            reasons = ("explicit kernel compilation",)
+        else:
+            reasons = compilation_reasons(self, linear_solver)
         prepared = None
-        if execution != "eager" and not reasons:
+        if not reasons:
             try:
                 names = tuple(
                     name
@@ -406,7 +400,7 @@ class VerosSetup(metaclass=abc.ABCMeta):
                 prepared = PreparedIntegrator(self, record_diagnostics=names, linear_solver=linear_solver)
             except CompiledCompatibilityError as error:
                 reasons = (str(error),)
-        if execution == "compiled" and prepared is None:
+        if compilation == "timestep" and prepared is None:
             raise CompiledCompatibilityError("; ".join(reasons))
         if prepared is not None:
             self.execution_mode = "compiled"
@@ -414,7 +408,7 @@ class VerosSetup(metaclass=abc.ABCMeta):
             logger.info("Execution: compiled")
             return run_compiled(self, prepared=prepared, show_progress_bar=show_progress_bar)
         self.execution_mode = "eager"
-        self.execution_reason = "explicit ordinary execution" if execution == "eager" else "; ".join(reasons)
+        self.execution_reason = "; ".join(reasons)
         if linear_solver is not None and linear_solver != rs.linear_solver:
             raise ValueError(
                 "An ordinary fallback cannot honor a compiled solver override; select the runtime solver explicitly"

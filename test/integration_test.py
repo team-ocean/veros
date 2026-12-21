@@ -178,24 +178,22 @@ def test_failures_zero_steps_and_configuration():
     assert not any(isinstance(value, jax.core.Tracer) for value in vars(prepared._template).values())
 
 
-def test_control_gradients():
+def test_constant_diffusivity_gradient():
     import jax
     from veros.setups.acc_basic import ACCBasicSetup
 
     sim = ACCBasicSetup(
         override=dict(nx=8, ny=8, dt_mom=600, dt_tracer=600, enable_tke=False),
-        control_parameters=("kappaH_0", "K_iso_0"),
     )
     sim.setup()
     prepared = sim.prepare_integrator(record_diagnostics=())
     initial = prepared.pack(sim.state)
 
     def objective(coefficient):
-        carry = prepared.replace_variables(initial, control_kappaH_0=coefficient)
-        final, _ = prepared.advance(carry, n_steps=3)
+        final, _ = prepared.advance(initial, n_steps=3, parameters={"kappaH_0": coefficient})
         return final.variables.temp[2:-2, 2:-2, -1, final.variables.tau].sum()
 
-    x = float(initial.variables.control_kappaH_0)
+    x = sim.state.settings.kappaH_0
     gradient = jax.grad(objective)(x)
     step = max(x * 1e-3, 1e-7)
     difference = (objective(x + step) - objective(x - step)) / (2 * step)
@@ -203,24 +201,22 @@ def test_control_gradients():
     np.testing.assert_allclose(gradient, difference, rtol=1e-4, atol=1e-4)
 
 
-def test_control_parameterization_inputs():
+def test_constant_diffusivity_parameters():
     import jax
     import jax.numpy as jnp
     from veros.core import eke, tke
     from veros.routines import tracing_context
     from veros.setups.acc_basic import ACCBasicSetup
 
-    controls = ("kappaH_0", "kappaM_0", "K_iso_0", "K_gm_0")
-    sim = ACCBasicSetup(
-        override=dict(nx=8, ny=8, dt_mom=600, dt_tracer=600, enable_tke=False), control_parameters=controls
-    )
+    names = ("kappaH_0", "kappaM_0", "K_iso_0", "K_gm_0")
+    sim = ACCBasicSetup(override=dict(nx=8, ny=8, dt_mom=600, dt_tracer=600, enable_tke=False))
     sim.setup()
     prepared = sim.prepare_integrator(record_diagnostics=())
     initial = prepared.pack(sim.state)
 
     def coefficients(values):
-        carry = prepared.replace_variables(initial, **{f"control_{name}": values[i] for i, name in enumerate(controls)})
-        state = prepared._make_state(carry.variables)
+        parameters = prepared.validate_parameters(dict(zip(names, values)))
+        state = prepared._make_state(initial.variables, parameters)
         with tracing_context(), state.variables.unlock():
             state.variables.Nsqr = jnp.ones_like(state.variables.Nsqr)
             tke.set_tke_diffusivities(state)

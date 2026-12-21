@@ -21,7 +21,6 @@ from veros.distributed import exchange_overlap, global_sum, global_max, global_m
 from veros.routines import tracing_context  # noqa: E402
 
 rs.num_proc = {1: (1, 1), 2: (2, 1), 4: (2, 2)}[MPI.COMM_WORLD.size]
-implementation = sys.argv[2] if len(sys.argv) > 2 else rs.linear_solver
 
 from veros.setups.acc_basic import ACCBasicSetup  # noqa: E402
 
@@ -76,17 +75,8 @@ sim = Simulation(
     )
 )
 sim.setup()
-p = sim.prepare_integrator(record_diagnostics=("averages",), checkpoint=True, linear_solver=implementation)
+p = sim.prepare_integrator(record_diagnostics=("averages",))
 c = p.pack(sim.state)
-if implementation == "petsc":
-    from veros.core.external.solvers.petsc_jax_ import CompiledPETScSolver
-
-    assert isinstance(p._template._linear_solver, CompiledPETScSolver)
-    if rst.proc_num > 1:
-        from veros._distributed_jax import numerical_communicator
-
-        # PETSc callbacks and mpi4jax transfers share this ordered communicator.
-        assert p._template._linear_solver._callback_comm == numerical_communicator(rs.mpi_comm)
 phase("Forward trajectory")
 advance = compile_serially(lambda carry: p.advance(carry, n_steps=3), c)
 final, records = advance(c)
@@ -180,39 +170,6 @@ for name in controls:
 del evaluate
 np.testing.assert_allclose(sum(shared_gradients.values()), tangent, rtol=1e-7, atol=1e-7)
 np.testing.assert_allclose(sum(shared_gradients.values()), finite_difference, rtol=2e-4, atol=1e-5)
-
-if implementation == "petsc":
-    phase("Distributed PETSc transpose and zero local tangents")
-    solver = p._template._linear_solver
-    shape = (sim.state.settings.nx // rs.num_proc[0], sim.state.settings.ny // rs.num_proc[1])
-    rng = np.random.default_rng(300 + rst.proc_rank)
-    rhs, direction, weight = (jnp.asarray(rng.normal(size=shape)) for _ in range(3))
-    if rst.proc_rank:
-        direction = jnp.zeros_like(direction)
-
-    def solve(value):
-        return solver._compiled_solve(value)[0]
-
-    transformed = compile_serially(lambda a, b: jax.jvp(solve, (a,), (b,)), rhs, direction)
-    _, tangent = transformed(rhs, direction)
-    jax.block_until_ready(tangent)
-    _, pullback = jax.vjp(jax.jit(solve), rhs)
-    cotangent = pullback(weight)[0]
-    jax.block_until_ready(cotangent)
-    lhs = rs.mpi_comm.allreduce(float(jnp.vdot(tangent, weight)), op=MPI.SUM)
-    rhs_dot = rs.mpi_comm.allreduce(float(jnp.vdot(direction, cotangent)), op=MPI.SUM)
-    np.testing.assert_allclose(lhs, rhs_dot, rtol=1e-9, atol=1e-8)
-    zero, converged = jax.jit(solver._compiled_solve)(jnp.zeros_like(rhs))
-    assert bool(converged)
-    np.testing.assert_array_equal(zero, np.zeros(shape))
-    bad_rhs = rhs.at[0, 0].set(jnp.nan) if rst.proc_rank == 0 else rhs
-    invalid, converged = jax.jit(solver._compiled_solve)(bad_rhs)
-    assert not bool(converged) and np.isnan(invalid).all()
-    if rst.proc_num > 1:
-        from veros.core.external.solvers import get_compiled_solver
-
-        selected = get_compiled_solver(sim.state, "best")
-        assert isinstance(selected, CompiledPETScSolver)
 
 # The halo adjoint includes boundaries, all four corners, and independent rank inputs.
 for cyclic in (False, True):

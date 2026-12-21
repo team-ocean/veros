@@ -12,14 +12,11 @@ from veros import runtime_settings
 
 
 @pytest.mark.parametrize("solver", ("streamfunction", "pressure"))
-@pytest.mark.parametrize("implementation", ("scipy_jax", "petsc"))
-def test_compiled_mpi(solver, implementation):
+def test_compiled_mpi(solver):
     if runtime_settings.backend != "jax":
         pytest.skip("compiled integration requires JAX")
     pytest.importorskip("mpi4py")
     pytest.importorskip("mpi4jax")
-    if implementation == "petsc":
-        pytest.importorskip("petsc4py.PETSc")
     launcher = shutil.which("mpiexec")
     if launcher is None:
         pytest.skip("mpiexec is required")
@@ -29,7 +26,7 @@ def test_compiled_mpi(solver, implementation):
         VEROS_DEVICE="cpu",
         VEROS_USE_SPECIAL_TDMA="0",
         JAX_PLATFORMS="cpu",
-        VEROS_LINEAR_SOLVER=implementation,
+        VEROS_LINEAR_SOLVER="scipy_jax",
     )
     env["PYTHONPATH"] = str(kernel.parents[2]) + os.pathsep + env.get("PYTHONPATH", "")
     results = []
@@ -52,12 +49,9 @@ def test_compiled_mpi(solver, implementation):
 
 
 @pytest.mark.parametrize("solver", ("streamfunction", "pressure"))
-@pytest.mark.parametrize("implementation", ("scipy_jax", "petsc"))
-def test_compiled_gpu_mpi(solver, implementation):
+def test_compiled_gpu_mpi(solver):
     if runtime_settings.backend != "jax" or runtime_settings.device != "gpu":
         pytest.skip("requires the JAX GPU backend")
-    if implementation == "petsc":
-        pytest.importorskip("petsc4py.PETSc")
     mpi = pytest.importorskip("mpi4jax")
     if not mpi.has_cuda_support():
         pytest.skip("mpi4jax CUDA support is required")
@@ -78,7 +72,7 @@ def test_compiled_gpu_mpi(solver, implementation):
     for ranks in (1, 2):
         print(f"Compiled GPU MPI {solver}: {ranks} ranks", flush=True)
         completed = subprocess.run(
-            [launcher, "-n", str(ranks), sys.executable, str(kernel), solver, implementation],
+            [launcher, "-n", str(ranks), sys.executable, str(kernel), solver],
             env=env,
             capture_output=True,
             text=True,
