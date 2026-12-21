@@ -11,12 +11,12 @@ def solve_kernel(state, rhs, boundary_val, coefficients, solve_fun):
     from veros.routines import CURRENT_CONTEXT
 
     if rst.proc_num > 1 and getattr(CURRENT_CONTEXT, "tracing", False):
-        from veros._distributed_jax import gather, local_slice
-
-        rhs_global = gather(rhs, state.dimensions, ("xt", "yt"))
-        boundary_global = gather(boundary_val, state.dimensions, ("xt", "yt"))
+        # Each rank solves the same global system so the collective and its
+        # transpose run on every rank inside the compiled timestep.
+        rhs_global = distributed.gather_replicated(rhs, state.dimensions, ("xt", "yt"))
+        boundary_global = distributed.gather_replicated(boundary_val, state.dimensions, ("xt", "yt"))
         solution, converged = solve_fun(rhs_global, boundary_global, coefficients)
-        return local_slice(solution, state.dimensions, ("xt", "yt")), converged
+        return distributed.local_slice(solution, state.dimensions, ("xt", "yt")), converged
 
     rhs_global = distributed.gather(rhs, state.dimensions, ("xt", "yt"))
     boundary_val_global = distributed.gather(boundary_val, state.dimensions, ("xt", "yt"))
