@@ -74,6 +74,8 @@ def _lower_solve(ctx, rhs, *, solver, transpose):
     return result
 
 
+# The lowering registers its host callback with the compilation context.
+# Run that registration whenever JAX emits a callback call.
 _lowering_options = {}
 if "cacheable" in signature(mlir.register_lowering).parameters:
     _lowering_options["cacheable"] = False
@@ -101,7 +103,7 @@ class CompiledPETScSolver(PETScSolver):
         jax.effects_barrier()
         comm = rs.mpi_comm
         if rst.proc_num > 1:
-            from veros._distributed_jax import numerical_communicator
+            from veros.distributed import numerical_communicator
 
             comm = numerical_communicator(comm)
         self._callback_comm = comm

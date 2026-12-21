@@ -54,15 +54,21 @@ Run a model on a 2 by 2 process grid::
 
 The default linear solver setting, ``best``, selects PETSc for distributed
 compiled runs when available and uses replicated JAX solves otherwise.
-Set ``VEROS_LINEAR_SOLVER=petsc`` or ``VEROS_LINEAR_SOLVER=scipy_jax`` before
-launch to select a solver explicitly. In Python, set
-``runtime_settings.linear_solver`` before setup. The replicated JAX solver
-stores and solves the global pressure system on each rank.
+Set ``VEROS_LINEAR_SOLVER=petsc`` to select PETSc explicitly or
+``VEROS_LINEAR_SOLVER=scipy_jax`` to select the JAX solver, which assembles
+and solves the full pressure system on every rank. In Python, set
+``runtime_settings.linear_solver`` before setup.
 
 All ranks must use the same timestep count, parameter names, and integration
-options. Compiled hooks must operate on rank-local data. Parallel file
-output requires MPI-enabled HDF5. The PETSc callbacks require
-``MPI_THREAD_MULTIPLE`` and use CPU vectors, including for GPU runs.
+options. Custom timestep routines such as ``set_forcing`` and
+``after_timestep`` receive rank-local model arrays during compiled execution.
+See :ref:`compiled-custom-hooks` for the routine and plugin requirements.
+Parallel file output requires MPI-enabled HDF5.
+
+JAX runs PETSc solves in host callbacks that can call MPI from worker threads.
+Veros raises an error when preparing the compiled PETSc solver if MPI provides
+less than ``MPI_THREAD_MULTIPLE``. PETSc callbacks use CPU vectors, including
+for GPU runs.
 
 .. _prepared-integration:
 
@@ -202,6 +208,8 @@ In a new Python session, select the backend before importing the setup.
     )
     resumed.setup()
     resumed.run(compilation="timestep")
+
+.. _compiled-custom-hooks:
 
 Custom hooks and diagnostics
 ----------------------------

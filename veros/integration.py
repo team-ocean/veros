@@ -111,14 +111,9 @@ class PreparedIntegrator:
         if not math.isfinite(simulation.state.settings.dt_tracer) or simulation.state.settings.dt_tracer <= 0:
             raise ValueError("dt_tracer must be finite and positive")
         if runtime_state.proc_num > 1:
-            from veros._distributed_jax import prepare_communicator
-            from veros.distributed import _mpi_comm_along_axis, proc_rank_to_index
+            from veros.distributed import prepare_compiled_communicators
 
-            prepare_communicator(runtime_settings.mpi_comm)
-            index = proc_rank_to_index(runtime_state.proc_rank)
-            for axis in (0, 1):
-                comm = _mpi_comm_along_axis(runtime_settings.mpi_comm, index[1 - axis], runtime_state.proc_rank, axis)
-                prepare_communicator(comm)
+            prepare_compiled_communicators()
         self.simulation = simulation
         self._step_dynamics = copy(simulation)._step_dynamics
         self._template = copy(simulation.state)

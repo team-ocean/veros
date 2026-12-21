@@ -5,6 +5,41 @@ from veros.routines import CURRENT_CONTEXT
 
 SCATTERED_DIMENSIONS = (("xt", "xu"), ("yt", "yu"))
 
+_numerical_communicators = {}
+
+
+def _prepare_numerical_communicator(comm):
+    """Prepare a separate communicator for staged MPI operations."""
+    # Staged operations and host MPI calls can run in different orders on
+    # different ranks. Separate communicators keep their messages apart.
+    from jax._src import effects
+    from mpi4jax._src.utils import OrderedMPIEffect
+
+    # These numerical transfers can be replayed during checkpoint recomputation.
+    # All ranks use the same schedule and a communicator separate from host I/O.
+    effects.remat_allowed_effects.add_type(OrderedMPIEffect)
+    key = MPI._handleof(comm)
+    if key not in _numerical_communicators:
+        _numerical_communicators[key] = comm.Dup()
+    return _numerical_communicators[key]
+
+
+def numerical_communicator(comm):
+    try:
+        return _numerical_communicators[MPI._handleof(comm)]
+    except KeyError:
+        raise RuntimeError("MPI communicator must be prepared before tracing an integration") from None
+
+
+def prepare_compiled_communicators():
+    """Collectively prepare the full grid and axis communicators before tracing."""
+    comm = rs.mpi_comm
+    _prepare_numerical_communicator(comm)
+    index = proc_rank_to_index(rst.proc_rank)
+    for axis in (0, 1):
+        axis_comm = _mpi_comm_along_axis(comm, index[1 - axis], rst.proc_rank, axis)
+        _prepare_numerical_communicator(axis_comm)
+
 
 def dist_context_only(function=None, *, noop_return_arg=None):
     def decorator(function):
@@ -82,8 +117,6 @@ def bcast(buf, comm, root=0):
         from mpi4jax import bcast
 
         if getattr(CURRENT_CONTEXT, "tracing", False):
-            from veros._distributed_jax import numerical_communicator
-
             comm = numerical_communicator(comm)
 
         buf = bcast(buf, root=root, comm=comm)
@@ -97,8 +130,6 @@ def allreduce(buf, op, comm):
         from mpi4jax import allreduce
 
         if getattr(CURRENT_CONTEXT, "tracing", False):
-            from veros._distributed_jax import numerical_communicator
-
             return allreduce(buf, op=op, comm=numerical_communicator(comm), sum_cotangents=True)
 
         buf = allreduce(buf, op=op, comm=comm)
@@ -314,7 +345,6 @@ def exchange_overlap(arr, var_grid, cyclic):
     tracing = getattr(CURRENT_CONTEXT, "tracing", False)
     if tracing:
         from mpi4py import MPI
-        from veros._distributed_jax import numerical_communicator
 
         comm = numerical_communicator(rs.mpi_comm)
 
@@ -508,6 +538,44 @@ def _gather_xy(nx, ny, arr):
 
     send(sendbuf, dest=0, tag=30, comm=rs.mpi_comm)
     return arr
+
+
+def gather_replicated(arr, dimensions, var_grid):
+    """Replicate unique local cells through a differentiable linear collective."""
+    from mpi4py import MPI
+    from veros.core.operators import numpy as npx, update, at
+
+    if not var_grid:
+        return arr
+    shape = list(arr.shape)
+    axes = []
+    for axis, dim in enumerate(var_grid):
+        for direction, names in enumerate(SCATTERED_DIMENSIONS):
+            if dim in names:
+                axes.append(direction)
+                shape[axis] = dimensions[dim] + 4
+    if not axes:
+        return arr
+    global_slice, local_slice = get_chunk_slices(dimensions["xt"], dimensions["yt"], var_grid, include_overlap=True)
+    rank_index = proc_rank_to_index(rst.proc_rank)
+    representative = all(rank_index[direction] == 0 for direction in (0, 1) if direction not in axes)
+    padded = npx.zeros(shape, dtype=arr.dtype)
+    if representative:
+        padded = update(padded, at[global_slice], arr[local_slice])
+    return allreduce(padded, MPI.SUM, rs.mpi_comm)
+
+
+def local_slice(arr, dimensions, var_grid):
+    """Select a local domain, including halos, from a replicated global array."""
+    indices = [slice(None)] * arr.ndim
+    rank_index = proc_rank_to_index(rst.proc_rank)
+    for axis, dim in enumerate(var_grid or ()):
+        for direction, names in enumerate(SCATTERED_DIMENSIONS):
+            if dim in names:
+                size = dimensions[dim] // rs.num_proc[direction]
+                start = size * rank_index[direction]
+                indices[axis] = slice(start, start + size + 4)
+    return arr[tuple(indices)]
 
 
 @dist_context_only(noop_return_arg=0)
