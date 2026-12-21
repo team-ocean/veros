@@ -49,7 +49,6 @@ def run(setup_file, *args, **kwargs):
     compilation = kwargs.pop("compilation", "auto")
     if compilation != "auto" and kwargs["backend"] != "jax":
         raise click.UsageError(f"--compilation {compilation} requires --backend jax")
-    execution = {"auto": "auto", "kernel": "eager", "timestep": "compiled"}[compilation]
 
     runtime_setting_kwargs = (
         "backend",
@@ -88,13 +87,13 @@ def run(setup_file, *args, **kwargs):
 
     sim = SetupClass(*args, **kwargs)
     run_kwargs = {}
-    if execution != "auto":
-        run_kwargs["execution"] = execution
+    if compilation != "auto":
+        run_kwargs["compilation"] = compilation
     if run_kwargs:
         try:
             inspect.signature(sim.run).bind(**run_kwargs)
         except TypeError as error:
-            raise click.UsageError(f"Setup run() does not accept the requested execution options: {error}") from error
+            raise click.UsageError(f"Setup run() does not accept the requested compilation mode: {error}") from error
     sim.setup()
     sim.run(**run_kwargs)
 

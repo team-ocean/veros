@@ -13,8 +13,8 @@ PETSc pressure solvers.
 Running a simulation
 --------------------
 
-Use ``--compilation`` to select the level of JAX compilation. Veros reports
-the execution path it selects.
+Use ``--compilation`` on the command line or ``compilation=`` in
+``simulation.run()``. Veros reports the execution path it selects.
 
 * ``auto`` (the default) uses compiled timesteps for compatible JAX setups
   and falls back to ordinary execution otherwise.
@@ -23,9 +23,7 @@ the execution path it selects.
 * ``timestep`` requires whole-timestep compilation and raises an error if the
   setup is incompatible.
 
-The ``kernel`` and ``timestep`` modes require ``--backend jax``. In Python,
-``simulation.run(execution=...)`` calls these modes ``eager`` and ``compiled``,
-respectively, and defaults to ``auto``.
+The ``kernel`` and ``timestep`` modes require the JAX backend.
 
 To run a fixed number of timesteps with diagnostics, restarts, and progress,
 call ``simulation.run_compiled(n_steps=24)`` after setup. Without ``n_steps``,
@@ -203,7 +201,7 @@ In a new Python session, select the backend before importing the setup.
         override=dict(restart_input_filename="acc_basic_0024.restart.h5", identifier="acc_continued")
     )
     resumed.setup()
-    resumed.run(execution="compiled")
+    resumed.run(compilation="timestep")
 
 Custom hooks and diagnostics
 ----------------------------

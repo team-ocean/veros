@@ -153,15 +153,16 @@ def test_cli_rejects_removed_execution_options(runner, tmp_path, removed_option)
 
 
 @pytest.mark.parametrize(
-    "options, execution, solver",
+    "compilation, solver",
     [
-        ([], "auto", "best"),
-        (["--compilation", "kernel"], "eager", "scipy"),
-        (["--compilation", "timestep"], "compiled", "petsc"),
-        (["--compilation", "timestep"], "compiled", "scipy_jax"),
+        (None, "best"),
+        ("auto", "scipy_jax"),
+        ("kernel", "scipy"),
+        ("timestep", "petsc"),
+        ("timestep", "scipy_jax"),
     ],
 )
-def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtime_options, options, execution, solver):
+def test_compilation_options_route_to_runner(runner, tmp_path, monkeypatch, runtime_options, compilation, solver):
     from types import SimpleNamespace
     from veros.setups.acc_basic import ACCBasicSetup
 
@@ -182,11 +183,10 @@ def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtim
     monkeypatch.setattr(veros.cli.veros_run, "_import_from_file", lambda path: SimpleNamespace(Setup=Setup))
     object.__setattr__(runtime_options, "__locked__", False)
     runtime_options.linear_solver = solver
+    options = ["--compilation", compilation] if compilation is not None else []
     result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", *options])
     assert result.exit_code == 0, result.output
-    expected = {}
-    if execution != "auto":
-        expected["execution"] = execution
+    expected = {"compilation": compilation} if compilation not in (None, "auto") else {}
     assert calls == [("setup", solver), ("run", solver, expected)]
 
 
@@ -232,7 +232,7 @@ def test_legacy_run_signature(runner, tmp_path, monkeypatch, runtime_options, ba
         assert calls == ["setup", "run"]
 
 
-def test_run_override_accepting_execution_only(runner, tmp_path, monkeypatch, runtime_options):
+def test_run_override_accepting_compilation_only(runner, tmp_path, monkeypatch, runtime_options):
     from types import SimpleNamespace
     from veros.setups.acc_basic import ACCBasicSetup
 
@@ -245,8 +245,8 @@ def test_run_override_accepting_execution_only(runner, tmp_path, monkeypatch, ru
         def setup(self):
             calls.append("setup")
 
-        def run(self, *, execution="auto"):
-            calls.append(execution)
+        def run(self, *, compilation="auto"):
+            calls.append(compilation)
 
     setup = tmp_path / "setup.py"
     setup.write_text("")
@@ -254,4 +254,4 @@ def test_run_override_accepting_execution_only(runner, tmp_path, monkeypatch, ru
     object.__setattr__(runtime_options, "__locked__", False)
     result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--compilation", "timestep"])
     assert result.exit_code == 0, result.output
-    assert calls == ["setup", "compiled"]
+    assert calls == ["setup", "timestep"]
