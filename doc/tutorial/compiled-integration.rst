@@ -13,15 +13,19 @@ PETSc pressure solvers.
 Running a simulation
 --------------------
 
-Choose an execution mode with ``--execution`` on the command line or
-``execution=`` in ``simulation.run()``. Veros reports the mode it uses.
+Use ``--compilation`` to select the level of JAX compilation. Veros reports
+the execution path it selects.
 
 * ``auto`` (the default) uses compiled timesteps for compatible JAX setups
   and falls back to ordinary execution otherwise.
-* ``compiled`` requires whole-timestep compilation and raises an error if the
+* ``kernel`` uses JIT-compiled JAX kernels and lets Python orchestrate each
+  timestep.
+* ``timestep`` requires whole-timestep compilation and raises an error if the
   setup is incompatible.
-* ``eager`` selects ordinary execution. Python orchestrates each timestep, and
-  the JAX backend can still compile individual kernels.
+
+The ``kernel`` and ``timestep`` modes require ``--backend jax``. In Python,
+``simulation.run(execution=...)`` calls these modes ``eager`` and ``compiled``,
+respectively, and defaults to ``auto``.
 
 To run a fixed number of timesteps with diagnostics, restarts, and progress,
 call ``simulation.run_compiled(n_steps=24)`` after setup. Without ``n_steps``,
@@ -31,7 +35,7 @@ on the host, and the driver writes a final restart when execution stops.
 
 To require compiled execution from the command line::
 
-    veros run acc_basic.py --backend jax --execution compiled
+    veros run acc_basic.py --backend jax --compilation timestep
 
 The first timestep's reported duration includes compilation. Subsequent timers
 measure synchronized numerical steps, input preparation, diagnostics, and I/O.
@@ -48,7 +52,7 @@ Install the MPI dependencies from a Veros checkout::
 Run a model on a 2 by 2 process grid::
 
     mpiexec -n 4 veros run acc_basic.py --backend jax --device cpu \
-        --num-proc 2 2 --execution compiled
+        --num-proc 2 2 --compilation timestep
 
 The default linear solver setting, ``best``, selects PETSc for distributed
 compiled runs when available and uses replicated JAX solves otherwise.
@@ -178,7 +182,7 @@ Command line
 
 .. code-block:: bash
 
-    veros run acc_basic.py --backend jax --execution compiled \
+    veros run acc_basic.py --backend jax --compilation timestep \
         -s restart_input_filename acc_basic_0024.restart.h5 \
         -s identifier acc_continued
 

@@ -63,10 +63,13 @@ def test_veros_copy_setup(setup, runner, tmpdir):
     assert "VEROS_VERSION" in setup_content
 
 
-def test_veros_run(runner, tmpdir, monkeypatch, runtime_options):
+@pytest.mark.parametrize("compilation", ("auto", "kernel", "timestep"))
+def test_veros_run(runner, tmpdir, monkeypatch, runtime_options, compilation):
     from veros import VerosSetup
 
     backend = runtime_options.backend
+    if compilation != "auto" and backend != "jax":
+        pytest.skip("explicit compilation levels require JAX")
 
     setup = "acc"
     runs = []
@@ -82,7 +85,14 @@ def test_veros_run(runner, tmpdir, monkeypatch, runtime_options):
     with runner.isolated_filesystem(tmpdir):
         result = runner.invoke(veros.cli.veros_copy_setup.cli, [setup])
 
-        args = [os.path.join(setup, f"{setup}.py"), "--backend", backend, "--diskless-mode"]
+        args = [
+            os.path.join(setup, f"{setup}.py"),
+            "--backend",
+            backend,
+            "--compilation",
+            compilation,
+            "--diskless-mode",
+        ]
         for name, value in dict(nx=8, ny=8, dt_mom=600, dt_tracer=600, runlen=1200).items():
             args.extend(("--override", name, str(value)))
 
@@ -90,7 +100,8 @@ def test_veros_run(runner, tmpdir, monkeypatch, runtime_options):
         result = runner.invoke(veros.cli.veros_run.cli, args)
 
         assert result.exit_code == 0, result.output
-        assert runs == [("compiled" if backend == "jax" else "eager", 2)]
+        expected = "compiled" if backend == "jax" and compilation != "kernel" else "eager"
+        assert runs == [(expected, 2)]
 
 
 def test_import_isolation(tmpdir):
@@ -120,20 +131,21 @@ def test_import_isolation(tmpdir):
     assert "mpi4py" not in imported_modules
 
 
-def test_compiled_requires_jax(runner, tmp_path):
+@pytest.mark.parametrize("compilation", ("kernel", "timestep"))
+def test_explicit_compilation_requires_jax(runner, tmp_path, compilation):
     setup = tmp_path / "setup.py"
     setup.write_text("")
-    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--execution", "compiled"])
+    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--compilation", compilation])
     assert result.exit_code == 2
-    assert "--execution compiled requires --backend jax" in result.output
+    assert f"--compilation {compilation} requires --backend jax" in result.output
 
 
-@pytest.mark.parametrize("removed_option", ("--compiled", "--compiled-solver"))
+@pytest.mark.parametrize("removed_option", ("--compiled", "--compiled-solver", "--execution"))
 def test_cli_rejects_removed_execution_options(runner, tmp_path, removed_option):
     setup = tmp_path / "setup.py"
     setup.write_text("")
     result = runner.invoke(
-        veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--execution", "compiled", removed_option]
+        veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--compilation", "timestep", removed_option]
     )
     assert result.exit_code == 2
     assert "No such option" in result.output
@@ -144,9 +156,9 @@ def test_cli_rejects_removed_execution_options(runner, tmp_path, removed_option)
     "options, execution, solver",
     [
         ([], "auto", "best"),
-        (["--execution", "eager"], "eager", "scipy"),
-        (["--execution", "compiled"], "compiled", "petsc"),
-        (["--execution", "compiled"], "compiled", "scipy_jax"),
+        (["--compilation", "kernel"], "eager", "scipy"),
+        (["--compilation", "timestep"], "compiled", "petsc"),
+        (["--compilation", "timestep"], "compiled", "scipy_jax"),
     ],
 )
 def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtime_options, options, execution, solver):
@@ -180,7 +192,7 @@ def test_execution_options_route_to_runner(runner, tmp_path, monkeypatch, runtim
 
 @pytest.mark.parametrize("backend", ("numpy", "jax"))
 @pytest.mark.parametrize("accepts_progress", (False, True))
-@pytest.mark.parametrize("options", ([], ["--execution", "compiled"]))
+@pytest.mark.parametrize("options", ([], ["--compilation", "timestep"]))
 def test_legacy_run_signature(runner, tmp_path, monkeypatch, runtime_options, backend, accepts_progress, options):
     from types import SimpleNamespace
     from veros.setups.acc_basic import ACCBasicSetup
@@ -240,6 +252,6 @@ def test_run_override_accepting_execution_only(runner, tmp_path, monkeypatch, ru
     setup.write_text("")
     monkeypatch.setattr(veros.cli.veros_run, "_import_from_file", lambda path: SimpleNamespace(Setup=Setup))
     object.__setattr__(runtime_options, "__locked__", False)
-    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--execution", "compiled"])
+    result = runner.invoke(veros.cli.veros_run.cli, [str(setup), "--backend", "jax", "--compilation", "timestep"])
     assert result.exit_code == 0, result.output
     assert calls == ["setup", "compiled"]
