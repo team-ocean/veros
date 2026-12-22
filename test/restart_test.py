@@ -1,5 +1,6 @@
 import os
 import numpy as np
+import pytest
 
 from veros import veros_routine
 from veros.setups.acc import ACCSetup
@@ -24,14 +25,26 @@ class RestartSetup(ACCSetup):
             diag.output_frequency = None
 
 
-def test_restart(tmpdir):
+@pytest.mark.parametrize("energy_floors", (False, True))
+def test_restart(tmpdir, energy_floors):
     os.chdir(tmpdir)
 
     timesteps_1 = 5
     timesteps_2 = 5
 
-    dt_tracer = 86_400 / 2
+    dt_tracer = 1800 if energy_floors else 86_400 / 2
     restart_file = "restart.h5"
+    energy_settings = {}
+    if energy_floors:
+        energy_settings.update(
+            enable_eke=True,
+            enable_eke_superbee_advection=False,
+            eke_transport_substeps=1,
+            enable_eke_zero_floor=True,
+            enable_tke=True,
+            enable_tke_zero_floor=True,
+            enable_idemix=True,
+        )
 
     acc_no_restart = RestartSetup(
         override=dict(
@@ -40,6 +53,7 @@ def test_restart(tmpdir):
             restart_output_filename=restart_file,
             dt_tracer=dt_tracer,
             runlen=timesteps_1 * dt_tracer,
+            **energy_settings,
         )
     )
     acc_no_restart.setup()
@@ -52,6 +66,7 @@ def test_restart(tmpdir):
             restart_output_filename=None,
             dt_tracer=dt_tracer,
             runlen=timesteps_2 * dt_tracer,
+            **energy_settings,
         )
     )
     acc_restart.setup()
