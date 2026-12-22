@@ -74,7 +74,7 @@ def set_eke_diffusivities_kernel(state):
     if settings.enable_eke and settings.enable_eke_isopycnal_diffusion:
         vs.K_iso = update(vs.K_iso, at[...], vs.K_gm)
     else:
-        vs.K_iso = update(vs.K_iso, at[...], settings.K_iso_0)  # always constant
+        vs.K_iso = update(vs.K_iso, at[...], settings.K_iso_0)
 
     if not settings.enable_eke:
         return KernelOutput(K_gm=vs.K_gm, K_iso=vs.K_iso)
