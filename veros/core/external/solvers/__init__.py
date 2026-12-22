@@ -69,7 +69,9 @@ def get_compiled_solver(state, linear_solver=None):
         raise ValueError("Compiled linear_solver must be 'best' or 'scipy_jax'")
     from veros.core.external.solvers.scipy_jax import JAXSciPySolver
 
-    return JAXSciPySolver(state)
+    solver = JAXSciPySolver(state)
+    solver.prepare_compiled()
+    return solver
 
 
 @memoize

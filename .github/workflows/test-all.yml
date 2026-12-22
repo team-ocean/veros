@@ -46,7 +46,7 @@ jobs:
         id: pip-cache
         with:
           path: ~/.cache/pip
-          key: ${{ matrix.os }}-pip-${{ matrix.python-version }}-${{ hashFiles('**/requirements*.txt') }}
+          key: ${{ matrix.os }}-pip-${{ matrix.python-version }}-${{ hashFiles('pyproject.toml', '**/requirements*.txt') }}
           restore-keys: |
             ${{ matrix.os }}-pip-${{ matrix.python-version }}-
 
@@ -71,7 +71,7 @@ jobs:
         run: |
           if [ ${{ matrix.backend }} == "jax" ]
           then
-            pip install -e .[test,jax]
+            pip install -e '.[test,jax-mpi]'
           else
             pip install -e .[test]
           fi
@@ -79,10 +79,7 @@ jobs:
       - name: Install optional requirements
         run: |
           # petsc4py needs Cython when built without isolation.
-          pip install mpi4py nanobind "cython>=3.0.0"
-          if [ ${{ matrix.backend }} == "jax" ]; then
-            pip install mpi4jax --no-build-isolation
-          fi
+          pip install mpi4py "cython>=3.0.0"
           pip install petsc==$PETSC_VERSION --no-build-isolation
           pip install petsc4py==$PETSC_VERSION --no-build-isolation
 
