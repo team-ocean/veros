@@ -40,8 +40,12 @@ def compilation_reasons(simulation, linear_solver=None):
     reasons = []
     if runtime_settings.backend != "jax":
         reasons.append("compiled integration requires the JAX backend")
-    if runtime_state.proc_num > 1:
-        reasons.append("compiled integration currently requires serial execution")
+    elif runtime_state.proc_num > 1:
+        from inspect import signature
+        from mpi4jax import allreduce
+
+        if "sum_cotangents" not in signature(allreduce).parameters:
+            reasons.append("compiled MPI integration requires mpi4jax >= 1.0.0")
     solver = runtime_settings.linear_solver if linear_solver is None else linear_solver
     if solver not in ("best", "scipy", "petsc", "scipy_jax"):
         raise ValueError("Unrecognized compiled linear_solver")
@@ -81,7 +85,7 @@ class PreparedIntegrator:
         simulation: An initialized :class:`veros.VerosSetup`.
         record_diagnostics: Names whose output events should be retained. By
             default, retain enabled diagnostics except snapshots.
-        checkpoint: Recompute step intermediates during differentiation.
+        checkpoint: Recompute step intermediates during serial differentiation.
         linear_solver: Override the compiled solver selection with
             ``scipy_jax`` or ``best``. Defaults to the runtime selection.
         fixed_parameters: Additional setting names used to prepare cached data
@@ -101,11 +105,17 @@ class PreparedIntegrator:
         reasons = compilation_reasons(simulation, linear_solver)
         if reasons:
             raise CompiledCompatibilityError("; ".join(reasons))
+        if checkpoint and runtime_state.proc_num > 1:
+            raise CompiledCompatibilityError("Timestep checkpointing is only supported for serial runs")
         import jax
         from veros.core.external.solvers import get_compiled_solver
 
         if not math.isfinite(simulation.state.settings.dt_tracer) or simulation.state.settings.dt_tracer <= 0:
             raise ValueError("dt_tracer must be finite and positive")
+        if runtime_state.proc_num > 1:
+            from veros.distributed import prepare_compiled_communicators
+
+            prepare_compiled_communicators()
         self.simulation = simulation
         self._step_dynamics = copy(simulation)._step_dynamics
         self._template = copy(simulation.state)
@@ -393,6 +403,7 @@ class PreparedIntegrator:
         import jax
         import jax.numpy as jnp
         from veros.core import numerics, isoneutral
+        from veros.distributed import global_and
 
         def advance(current):
             state = self._make_state(current.variables, parameters, step_inputs)
@@ -432,7 +443,7 @@ class PreparedIntegrator:
                     carry.variables, parameters.get("K_iso_0", settings.K_iso_0), settings.dt_tracer
                 )
                 slope_cutoff = parameters.get("iso_slopec", settings.iso_slopec)
-                failed = (carry.failure_code == 0) & ~(slope_limit >= slope_cutoff)
+                failed = (carry.failure_code == 0) & ~global_and(slope_limit >= slope_cutoff)
                 carry = carry._replace(
                     failure_code=jnp.where(failed, 4, carry.failure_code),
                     failed_iteration=jnp.where(failed, carry.variables.itt + 1, carry.failed_iteration),

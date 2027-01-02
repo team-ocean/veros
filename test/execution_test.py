@@ -64,12 +64,19 @@ def test_selection_and_ordinary_fallback():
     assert "after_timestep" in sim.execution_reason
     assert events == [3, 4, 5]
     with pytest.raises(CompiledCompatibilityError):
-        sim.run(execution="compiled")
+        sim.run(compilation="timestep")
     assert events == [3, 4, 5]
-    sim.run(show_progress_bar=False, execution="eager")
-    assert events == [3, 4, 5, 6, 7, 8]
-    with pytest.raises(ValueError, match="execution"):
-        sim.run(execution="unknown")
+    if runtime_settings.backend == "jax":
+        sim.run(show_progress_bar=False, compilation="kernel")
+        assert events == [3, 4, 5, 6, 7, 8]
+    else:
+        with pytest.raises(CompiledCompatibilityError, match="kernel compilation requires the JAX backend"):
+            sim.run(compilation="kernel")
+        assert events == [3, 4, 5]
+    with pytest.raises(ValueError, match="compilation"):
+        sim.run(compilation="unknown")
+    with pytest.raises(TypeError, match="execution"):
+        sim.run(execution="compiled")
     object.__setattr__(runtime_settings, "linear_solver", "scipy")
     assert any("solver 'scipy'" in reason for reason in compilation_reasons(sim))
     if runtime_settings.backend == "jax":
@@ -104,7 +111,7 @@ def test_step_override_uses_ordinary_execution(monkeypatch, override_location):
     assert "step" in sim.execution_reason
     assert events == [0, 1, 2]
     with pytest.raises(CompiledCompatibilityError, match="step"):
-        sim.run(execution="compiled")
+        sim.run(compilation="timestep")
     assert events == [0, 1, 2]
 
 
@@ -139,7 +146,7 @@ def test_diagnostic_output_override_uses_ordinary_execution(monkeypatch, overrid
     assert "output" in sim.execution_reason
     assert events == [0, 1, 2]
     with pytest.raises(CompiledCompatibilityError, match="output"):
-        sim.run(execution="compiled")
+        sim.run(compilation="timestep")
     assert events == [0, 1, 2]
 
 
