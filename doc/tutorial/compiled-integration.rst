@@ -181,6 +181,12 @@ model state and clock. The setup supplies the run settings, so repeat any
 explicit overrides you used for the original run. When writing to the same
 directory, give the resumed run a new identifier for its diagnostic files.
 
+An observation taken immediately after a restart read may depend on derived
+fields that the restart file omits. For example, meridional heat transport in
+the research examples uses the Gent--McWilliams streamfunction ``B1_gm``.
+Save the observation or its derived inputs if you need that value at the
+restart time.
+
 Command line
 ++++++++++++
 

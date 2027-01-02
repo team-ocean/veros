@@ -1,6 +1,8 @@
 import os
 import math
 
+import numpy as np
+
 from veros import logger, runtime_settings, runtime_state
 from veros.io_tools import hdf5 as h5tools
 from veros.signals import do_not_disturb
@@ -92,6 +94,13 @@ def read_restart(state):
         restart_vars = {var: meta for var, meta in state.var_meta.items() if meta.write_to_restart and meta.active}
         _, restart_data = read_from_h5(state.dimensions, restart_vars, infile, "core", settings.enable_cyclic_x)
 
+        if settings.enable_partial_cells and "hfacT" in restart_data:
+            interior = (slice(2, -2), slice(2, -2))
+            stored_wet = np.asarray(restart_data["hfacT"])[interior] > 0
+            active_wet = np.asarray(state.variables.maskT)[interior]
+            if not np.array_equal(stored_wet, active_wet):
+                raise RuntimeError(f"Restart file {restart_filename} has different wet-cell indices")
+
         for key in restart_vars.keys():
             try:
                 var_data = restart_data[key]
@@ -111,6 +120,11 @@ def read_restart(state):
                 raise RuntimeError(f"No restart data found for variable {key} in {restart_filename}") from None
 
             setattr(state.variables, key, var_data)
+
+        if settings.enable_partial_cells:
+            from veros.core.geometry import geometry_from_fractions
+
+            state.variables.update(geometry_from_fractions(state, state.variables.hfacT))
 
         # diagnostic restarts
         for diag_name, diagnostic in state.diagnostics.items():
