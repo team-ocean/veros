@@ -328,4 +328,10 @@ def integrate_tke_kernel(state):
 
         conditional_outputs.update(dtke=vs.dtke)
 
+    if settings.enable_tke_zero_floor:
+        energy = vs.tke[2:-2, 2:-2, :, vs.taup1]
+        correction = npx.where(water_mask, npx.maximum(-energy, 0), 0)
+        vs.tke = update_add(vs.tke, at[2:-2, 2:-2, :, vs.taup1], correction)
+        conditional_outputs.update(tke_floor_work=update(vs.tke_floor_work, at[2:-2, 2:-2], correction / dt_tke))
+
     return KernelOutput(tke=vs.tke, tke_surf_corr=vs.tke_surf_corr, tke_diss=vs.tke_diss, **conditional_outputs)
