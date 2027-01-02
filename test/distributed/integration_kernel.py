@@ -85,10 +85,15 @@ if implementation == "petsc":
 
     assert isinstance(p._template._linear_solver, CompiledPETScSolver)
     if rst.proc_num > 1:
+        import mpi4jax
+
         from veros.distributed import numerical_communicator
 
         # PETSc callbacks and mpi4jax transfers share this ordered communicator.
-        assert p._template._linear_solver._callback_comm == numerical_communicator(rs.mpi_comm)
+        solver = p._template._linear_solver
+        assert solver._callback_comm == numerical_communicator(rs.mpi_comm)
+        if hasattr(mpi4jax, "ordered_effect"):
+            assert solver._effect is mpi4jax.ordered_effect
 phase("Forward trajectory")
 advance = compile_serially(lambda carry: p.advance(carry, n_steps=3), c)
 final, records = advance(c)

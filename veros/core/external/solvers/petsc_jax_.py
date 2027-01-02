@@ -27,22 +27,21 @@ class PETScEffect(effects.Effect):
 _single_rank_effect = PETScEffect()
 
 
-def _solver_effect():
+def _solver_effect(comm):
     if rst.proc_num > 1:
-        from mpi4jax._src.utils import ordered_effect
+        from veros.distributed import compiled_mpi_effect
 
-        effect = ordered_effect
-    else:
-        effect = _single_rank_effect
-        for registry in (
-            effects.lowerable_effects,
-            effects.control_flow_allowed_effects,
-            effects.ordered_effects,
-            effects.shardable_ordered_effects,
-        ):
-            registry.add_type(PETScEffect)
-    effects.remat_allowed_effects.add_type(type(effect))
-    return effect
+        return compiled_mpi_effect(comm)
+
+    for registry in (
+        effects.lowerable_effects,
+        effects.control_flow_allowed_effects,
+        effects.ordered_effects,
+        effects.shardable_ordered_effects,
+        effects.remat_allowed_effects,
+    ):
+        registry.add_type(PETScEffect)
+    return _single_rank_effect
 
 
 _solve_p = Primitive("veros_petsc_solve")
@@ -117,7 +116,7 @@ class CompiledPETScSolver(PETScSolver):
             ksp.setUp()
         self._residual_petsc = self._rhs_petsc.duplicate()
         self._magnitude = np.empty((), dtype=np.float64)
-        self._effect = _solver_effect()
+        self._effect = _solver_effect(comm)
 
     def _compiled_solve(self, rhs):
         return _solve_p.bind(rhs, solver=self, transpose=False)
