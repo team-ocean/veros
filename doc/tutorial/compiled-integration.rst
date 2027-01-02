@@ -7,21 +7,23 @@ JAX transformations such as ``jax.grad`` to functions that use this timestep.
 You can also drive the timestep with inputs that change during a run, such
 as a prescribed diffusivity schedule. Setup and file output run on the host.
 
-Compiled execution supports serial CPU and GPU runs with the JAX pressure
-solver.
+Compiled execution supports CPU, GPU, and distributed MPI runs with the JAX
+pressure solver.
 
 Running a simulation
 --------------------
 
-Choose an execution mode with ``--execution`` on the command line or
-``execution=`` in ``simulation.run()``. Veros reports the mode it uses.
+Use ``--compilation`` on the command line or ``compilation=`` in
+``simulation.run()``. Veros reports the execution path it selects.
 
 * ``auto`` (the default) uses compiled timesteps for compatible JAX setups
   and falls back to ordinary execution otherwise.
-* ``compiled`` requires whole-timestep compilation and raises an error if the
+* ``kernel`` uses JIT-compiled JAX kernels and lets Python orchestrate each
+  timestep.
+* ``timestep`` requires whole-timestep compilation and raises an error if the
   setup is incompatible.
-* ``eager`` selects ordinary execution. Python orchestrates each timestep, and
-  the JAX backend can still compile individual kernels.
+
+The ``kernel`` and ``timestep`` modes require the JAX backend.
 
 To run a fixed number of timesteps with diagnostics, restarts, and progress,
 call ``simulation.run_compiled(n_steps=24)`` after setup. Without ``n_steps``,
@@ -31,11 +33,35 @@ on the host, and the driver writes a final restart when execution stops.
 
 To require compiled execution from the command line::
 
-    veros run acc_basic.py --backend jax --execution compiled
+    veros run acc_basic.py --backend jax --compilation timestep
 
 The first timestep's reported duration includes compilation. Subsequent timers
 measure synchronized numerical steps, input preparation, diagnostics, and I/O.
 Use ordinary execution for timings of individual numerical routines.
+
+Run across MPI ranks
+--------------------
+
+Compiled MPI runs require mpi4jax 1.0.0 or later. Install the MPI dependencies
+from a Veros checkout::
+
+    python -m pip install -e '.[jax-mpi]'
+
+Run a model on a 2 by 2 process grid::
+
+    mpiexec -n 4 veros run acc_basic.py --backend jax --device cpu \
+        --num-proc 2 2 --compilation timestep
+
+Whole-timestep compilation uses ``scipy_jax``, which assembles and solves the
+full pressure system on every rank. This is the solver selected by the default
+``best`` setting for a compiled timestep. To use PETSc with JAX, select
+``VEROS_LINEAR_SOLVER=petsc`` and run with ``--compilation kernel``.
+
+All ranks must use the same timestep count, parameter names, and integration
+options. Custom timestep routines such as ``set_forcing`` and
+``after_timestep`` receive rank-local model arrays during compiled execution.
+See :ref:`compiled-custom-hooks` for the routine and plugin requirements.
+Parallel file output requires MPI-enabled HDF5.
 
 .. _prepared-integration:
 
@@ -153,7 +179,7 @@ Command line
 
 .. code-block:: bash
 
-    veros run acc_basic.py --backend jax --execution compiled \
+    veros run acc_basic.py --backend jax --compilation timestep \
         -s restart_input_filename acc_basic_0024.restart.h5 \
         -s identifier acc_continued
 
@@ -174,7 +200,9 @@ In a new Python session, select the backend before importing the setup.
         override=dict(restart_input_filename="acc_basic_0024.restart.h5", identifier="acc_continued")
     )
     resumed.setup()
-    resumed.run(execution="compiled")
+    resumed.run(compilation="timestep")
+
+.. _compiled-custom-hooks:
 
 Custom hooks and diagnostics
 ----------------------------
