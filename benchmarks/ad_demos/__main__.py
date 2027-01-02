@@ -34,6 +34,7 @@ def write_result(path, result):
 
 
 def worker(name, config, path):
+    config = dict(config, artifact_directory=str(path.parent))
     start = time.monotonic()
     result = dict(demo=name, config=config, measured_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
     checks = None
@@ -57,6 +58,9 @@ def worker(name, config, path):
         jax.config.update("jax_enable_x64", runtime_settings.float_type == "float64")
         result.update(jax_version=jax.__version__, devices=[str(device) for device in jax.devices()])
         result.update(dtype=runtime_settings.float_type, use_special_tdma=runtime_settings.use_special_tdma)
+        from .provenance import collect
+
+        result["provenance"] = collect(config, source_directory=path.parent / "sources")
         from .common import Checks
 
         def checkpoint_result():
@@ -69,6 +73,7 @@ def worker(name, config, path):
             write_result(path, result)
 
         checks = Checks(on_update=checkpoint_result)
+        checkpoint_result()
         if name in CASES:
             from .research import run
         elif name == "bathymetry_optimization":
@@ -106,9 +111,20 @@ def main():
     parser.add_argument("--matrix", action="store_true", help="print machine-readable capability and question coverage")
     parser.add_argument("--task", choices=tuple(TASKS))
     parser.add_argument("--response", choices=tuple(RESPONSES))
-    parser.add_argument("--setup", choices=("acc", "global_4deg"), default="acc")
-    parser.add_argument("--mode", choices=("smoke", "acceptance"), default="smoke")
+    parser.add_argument("--setup", choices=("acc", "global_4deg", "adjusted_basin"), default="acc")
+    parser.add_argument("--mode", choices=("smoke", "study", "acceptance"), default="smoke")
     parser.add_argument("--physics", choices=("default", "fixed"), default="default")
+    parser.add_argument("--neutral-policy", choices=("default", "nonstable"), default="default")
+    parser.add_argument("--tke-policy", choices=("default", "positive_diffusion"))
+    parser.add_argument("--ram-checkpoints", type=int, default=4)
+    parser.add_argument("--disk-checkpoints", type=int, default=0)
+    parser.add_argument("--checkpoint-storage", choices=("host", "device"))
+    parser.add_argument(
+        "--reverse-backend-optimization-level",
+        type=int,
+        choices=(0,),
+        help="apply backend optimization level zero only to checkpoint reverse executables",
+    )
     parser.add_argument("--device", choices=("cpu", "gpu"), default="cpu")
     parser.add_argument("--steps", type=int)
     parser.add_argument("--spinup-steps", type=int, default=0)
@@ -124,10 +140,35 @@ def main():
         return 0
     if (args.steps is not None and args.steps < 1) or args.spinup_steps < 0 or args.timeout <= 0:
         parser.error("steps and timeout must be positive; spinup-steps must be nonnegative")
-    config = {key: getattr(args, key) for key in ("setup", "mode", "physics", "device", "steps", "spinup_steps")}
+    if args.ram_checkpoints < 0 or args.disk_checkpoints < 0 or args.ram_checkpoints + args.disk_checkpoints < 1:
+        parser.error("checkpoint counts must be nonnegative with at least one slot")
+    config = {
+        key: getattr(args, key)
+        for key in (
+            "setup",
+            "mode",
+            "physics",
+            "device",
+            "steps",
+            "spinup_steps",
+            "neutral_policy",
+            "ram_checkpoints",
+            "disk_checkpoints",
+        )
+    }
+    if args.tke_policy is not None:
+        config["tke_policy"] = args.tke_policy
+    if args.reverse_backend_optimization_level is not None:
+        config["reverse_backend_optimization_level"] = args.reverse_backend_optimization_level
+    if args.checkpoint_storage is not None:
+        config["checkpoint_storage"] = args.checkpoint_storage
     if args.worker:
         if args.demo in ("all", "matrix"):
             parser.error("a worker requires one demo")
+        if (args.reverse_backend_optimization_level is not None or args.checkpoint_storage is not None) and (
+            args.demo not in CASES or CASES[args.demo].response not in ("local", "trajectory")
+        ):
+            parser.error("checkpoint execution options require finite-response matrix cases")
         worker(args.demo, config, args.output)
         return 0
     args.output.mkdir(parents=True, exist_ok=True)
@@ -142,6 +183,10 @@ def main():
         )
         if not names:
             parser.error("no matrix demos match this selection")
+    if (args.reverse_backend_optimization_level is not None or args.checkpoint_storage is not None) and any(
+        name not in CASES or CASES[name].response not in ("local", "trajectory") for name in names
+    ):
+        parser.error("checkpoint execution options require finite-response matrix cases")
     results = []
     for name in names:
         result_path, log_path = args.output / f"{name}.json", args.output / f"{name}.log"
@@ -162,7 +207,7 @@ def main():
         environment = dict(os.environ, VEROS_BACKEND="jax", VEROS_DEVICE=args.device)
         environment.setdefault("OMP_NUM_THREADS", "1")
         environment.setdefault("OPENBLAS_NUM_THREADS", "1")
-        environment["JAX_PLATFORMS"] = "cpu" if args.device == "cpu" else "cuda"
+        environment["JAX_PLATFORMS"] = "cpu" if args.device == "cpu" else "cuda,cpu"
         print(f"Running {name} ({args.mode}, {args.setup})", flush=True)
         with log_path.open("w") as log:
             try:
