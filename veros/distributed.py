@@ -8,6 +8,23 @@ SCATTERED_DIMENSIONS = (("xt", "xu"), ("yt", "yu"))
 _numerical_communicators = {}
 
 
+def compiled_mpi_effect(comm):
+    """Return the shared ordering effect for staged MPI operations."""
+    import mpi4jax
+
+    if hasattr(mpi4jax, "ordered_effect"):
+        return mpi4jax.ordered_effect
+
+    # mpi4jax 1.0.0 has neither the public effect nor checkpoint registration.
+    import jax
+    from jax._src import effects
+
+    jaxpr = jax.make_jaxpr(lambda: mpi4jax.barrier(comm=comm))().jaxpr
+    (effect,) = jaxpr.effects
+    effects.remat_allowed_effects.add_type(type(effect))
+    return effect
+
+
 def _prepare_numerical_communicator(comm):
     """Prepare a separate communicator for staged MPI operations."""
     from mpi4py import MPI
@@ -16,7 +33,9 @@ def _prepare_numerical_communicator(comm):
     # different ranks. Separate communicators keep their messages apart.
     key = MPI._handleof(comm)
     if key not in _numerical_communicators:
-        _numerical_communicators[key] = comm.Dup()
+        numerical_comm = comm.Dup()
+        compiled_mpi_effect(numerical_comm)
+        _numerical_communicators[key] = numerical_comm
     return _numerical_communicators[key]
 
 
